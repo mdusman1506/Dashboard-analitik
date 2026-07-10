@@ -1,28 +1,49 @@
-<div align="center">
+---
+geometry:
+  - top=3cm
+  - left=4cm
+  - right=3cm
+  - bottom=3cm
+fontsize: 12pt
+linestretch: 1.5
+papersize: a4
+header-includes:
+  - \usepackage{mathptmx}
+  - \usepackage{graphicx}
+---
 
-# LAPORAN TUGAS BESAR
-## MATA KULIAH ANALITIK DAN VISUALISASI DATA
+\begin{center}
 
-<br><br><br>
+\vspace*{1cm}
 
-### TEMA PROYEK:
-**"Perancangan Arsitektur Big Data dan Visualisasi Analitik untuk Optimasi Strategi Penjualan Ritel Berbasis Web Dashboard"**
+\Large \textbf{LAPORAN TUGAS BESAR} \\
+\Large \textbf{MATA KULIAH ANALITIK DAN VISUALISASI DATA}
 
-<br><br><br><br><br>
+\vspace{1.5cm}
 
-**Disusun Oleh:**
-**MUHAMMAD USMAN**
-*(Kelompok 10 - Tantangan & Arsitektur Visualisasi Big Data)*
+\textbf{TEMA PROYEK:} \\
+\textbf{"Perancangan Arsitektur Big Data dan Visualisasi Analitik untuk Optimasi Strategi Penjualan Ritel Berbasis Web Dashboard"}
 
-<br><br><br><br><br>
+\vspace{1.5cm}
 
-### PROGRAM STUDI INFORMATIKA
-### UNIVERSITAS DIAN NUSANTARA
-### TAHUN 2024
+% PASTIKAN FILE LOGO bernama "logo_kampus.png" ada di folder ini
+\includegraphics[width=6cm]{logo_kampus.png}
 
-</div>
+\vspace{1.5cm}
 
-<div style="page-break-after: always;"></div>
+\textbf{Disusun Oleh:} \\
+\textbf{MUHAMMAD USMAN} \\
+\textit{(Kelompok 10 - Tantangan \& Arsitektur Visualisasi Big Data)}
+
+\vspace{1.5cm}
+
+\large \textbf{PROGRAM STUDI INFORMATIKA} \\
+\large \textbf{UNIVERSITAS DIAN NUSANTARA} \\
+\large \textbf{TAHUN 2024}
+
+\end{center}
+
+\newpage
 
 ---
 
@@ -31,12 +52,11 @@ Puji syukur ke hadirat Tuhan Yang Maha Esa atas segala rahmat dan karunia-Nya se
 
 Penulis menyadari bahwa penyusunan laporan ini tidak lepas dari bimbingan, dukungan, serta evaluasi dari berbagai pihak. Melalui tugas ini, penulis berharap rancangan sistem analitik yang diajukan dapat memberikan referensi bernilai bagi akademisi maupun praktisi di bidang *Data Science* dan *Business Intelligence*.
 
-<br>
 Jakarta, 10 Juli 2024
-<br><br>
-**Muhammad Usman**
+\vspace{1.5cm} \\
+\textbf{Muhammad Usman}
 
-<div style="page-break-after: always;"></div>
+\newpage
 
 ---
 
@@ -85,7 +105,7 @@ Jakarta, 10 Juli 2024
 
 **DAFTAR PUSTAKA** .................................................................................................. 14
 
-<div style="page-break-after: always;"></div>
+\newpage
 
 ---
 
@@ -102,9 +122,9 @@ Tabel 2.1. Kamus Data Atribut Transaksi POS
 Tabel 3.1. Hasil Komparasi Data Sebelum dan Sesudah Tahap Pembersihan
 Tabel 4.1. Ringkasan Statistik Deskriptif dari 1.200 Rekaman Data
 
-*(Catatan: Anda dapat melampirkan screenshot aplikasi (*snipping tool*) dari layar Anda untuk menggantikan teks Gambar 5.1 - 5.4 saat Anda memindahkan teks ini ke Microsoft Word).*
+*(Catatan: Anda dapat melampirkan screenshot aplikasi (*snipping tool*) dari layar Anda untuk menggantikan teks Gambar 5.1 - 5.4).*
 
-<div style="page-break-after: always;"></div>
+\newpage
 
 ---
 
@@ -114,7 +134,7 @@ Penelitian ini memaparkan rancang bangun *end-to-end data pipeline* dan visualis
 
 Sistem diimplementasikan ke dalam antarmuka berbasis Web yang menampung 7 grafik interaktif, terbagi menjadi tiga segmen pilar (Overview, Product, Customers). Temuan utama dari eksperimen ini menunjukkan adanya dominasi metode pembayaran *cashless* (QRIS) serta hukum kesenjangan Pareto, di mana produk bervolume rendah (Elektronik) mendominasi lebih dari 70% perolehan laba kotor perusahaan.
 
-<div style="page-break-after: always;"></div>
+\newpage
 
 ---
 
@@ -142,7 +162,7 @@ Ruang lingkup analisis dibatasi pada:
 2. Rentang riwayat waktu transaksi mencakup dua kuartal awal (Q1 dan Q2), yakni periode Januari hingga Juni tahun 2024.
 3. Arsitektur penyajian visualisasi menggunakan *Framework Laravel* (PHP) sebagai jembatan antara *database* MySQL dan kanvas grafis pada antarmuka *browser*.
 
-<div style="page-break-after: always;"></div>
+\newpage
 
 ---
 
@@ -175,7 +195,7 @@ Berikut adalah definisi operasional dari setiap variabel (kolom) yang terdapat p
 | `kota` | Varchar | Variabel geografis yang mencatat titik penjualan (contoh: Jakarta). |
 | `metode_pembayaran` | Varchar | Instrumen likuidasi yang digunakan (QRIS, Tunai, Kartu Kredit). |
 
-<div style="page-break-after: always;"></div>
+\newpage
 
 ---
 
@@ -195,7 +215,7 @@ Pada pengujian awal (fase raw), ditemukan risiko tingginya varians penulisan nil
 ### 3.4. Transformasi Tipe Data
 Atribut `tanggal` yang pada mulanya terdeteksi oleh sistem sebagai tipe variabel bebas (*String / Object*) diubah secara *hardcode* menjadi tipe objek *Datetime*. Transformasi ini krusial agar mesin visualisasi dapat menghitung rentang jarak temporal (kuartalan/bulanan) untuk menghasilkan perhitungan *Moving Average*.
 
-<div style="page-break-after: always;"></div>
+\newpage
 
 ---
 
@@ -214,7 +234,7 @@ Dalam identifikasi *outlier* statistik, ditemukan titik ekstrim atas (*Upper Bou
 ### 4.3. Pemodelan Tren Waktu Historis
 Observasi secara runtut waktu (*Time-Series*) pada perolehan kumulatif bulan Januari hingga Juni memperlihatkan grafik yang bergelombang (fluktuatif). Analisis tren historis ini mengonfirmasi adanya momentum musiman (*Seasonal Pattern*) pada pergerakan ritel.
 
-<div style="page-break-after: always;"></div>
+\newpage
 
 ---
 
@@ -241,7 +261,7 @@ Sistem juga dirancang mengadopsi prinsip desain *Glassmorphism* modern serta men
 ### 5.3. Interaktivitas dan Filter Data Dinamis
 Fungsi penyaringan data tidak diletakkan secara tradisional, melainkan dibangun di dalam arsitektur laci luring tersembunyi (*Offcanvas Drawer*). Pengguna (*Manager*) dapat memfilter 1.200 data tersebut ke tingkat mikroskopis berdasarkan spesifikasi Tanggal, Kota, dan Pembayaran yang terkalkulasi otomatis (*Auto Re-render*) tanpa perlunya *reload* halaman. Sistem turut menyediakan modul *DataTables* untuk ekspor laporan berformat *Portable Document Format* (PDF).
 
-<div style="page-break-after: always;"></div>
+\newpage
 
 ---
 
@@ -258,7 +278,7 @@ Tinjauan pada rasio visual *Doughnut Chart* metode pembayaran menemukan anomali 
 ### 6.3. Analisis Korelasi (Hukum Pareto pada Penjualan)
 Observasi pada titik distribusi *Scatter Plot* menyimpulkan adanya relasi kuantitatif berbalik arah. Kategori bernilai ekonomi rendah (seperti Alat Tulis / Buku) bergerak cepat keluar dari gudang secara borongan (*Bulk-Buying*). Sebaliknya, produk komputasi (Laptop) jarang bergerak keluar (frekuensi lambat), tetapi secara kapitalisasi *revenue*, 20% komoditas laptop ini menyokong lebih dari 80% perolehan laba kotor perusahaan (Sesuai dengan hukum ekonomi *Pareto Principle*).
 
-<div style="page-break-after: always;"></div>
+\newpage
 
 ---
 
