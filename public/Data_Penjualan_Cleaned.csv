@@ -1,0 +1,1201 @@
+id,tanggal,produk,kategori,jumlah,harga,total,kota,metode_pembayaran
+1,2024-04-23,Tas,ATK,5,200000,1000000,Jakarta,Cash
+2,2024-02-06,Laptop,Elektronik,15,8000000,120000000,Makassar,QRIS
+3,2024-02-12,Mouse,Elektronik,6,100000,600000,Surabaya,Cash
+4,2024-04-22,Buku,ATK,11,75000,825000,Bandung,QRIS
+5,2024-06-29,Tas,Aksesoris,13,200000,2600000,Makassar,QRIS
+6,2024-05-15,Lainnya,Aksesoris,9,100000,900000,Medan,QRIS
+7,2024-02-14,Buku,ATK,9,75000,675000,Surabaya,QRIS
+8,2024-03-21,Pulpen,Elektronik,12,5000,60000,Surabaya,"Kartu Kredit"
+9,2024-05-01,Tas,ATK,12,200000,2400000,Jakarta,Cash
+10,2024-05-09,Mouse,ATK,5,100000,500000,Surabaya,Cash
+11,2024-02-23,Pulpen,ATK,14,5000,70000,Medan,QRIS
+12,2024-06-10,Buku,Elektronik,15,75000,1125000,Jakarta,QRIS
+13,2024-03-21,Buku,Elektronik,7,75000,525000,Bandung,QRIS
+14,2024-02-19,Keyboard,Pakaian,7,250000,1750000,Jakarta,"Kartu Kredit"
+15,2024-02-02,Headset,Pakaian,2,300000,600000,Jakarta,QRIS
+16,2024-06-23,Lainnya,Elektronik,1,100000,100000,Jakarta,Cash
+17,2024-01-23,Mouse,Elektronik,8,100000,800000,Surabaya,QRIS
+18,2024-01-10,Mouse,Elektronik,2,100000,200000,Makassar,Cash
+19,2024-01-20,Tas,ATK,3,200000,600000,Bandung,Cash
+20,2024-01-09,Tas,Pakaian,5,200000,1000000,Makassar,"Kartu Kredit"
+21,2024-04-17,Tas,Pakaian,12,200000,2400000,Medan,"Kartu Kredit"
+22,2024-04-12,Headset,Pakaian,7,300000,2100000,Jakarta,"Transfer Bank"
+23,2024-06-02,Tas,Elektronik,15,200000,3000000,Surabaya,QRIS
+24,2024-02-09,Headset,ATK,6,300000,1800000,Medan,QRIS
+25,2024-04-16,Pulpen,Elektronik,10,5000,50000,Bandung,Cash
+26,2024-01-29,Laptop,Pakaian,6,8000000,48000000,Jakarta,"Transfer Bank"
+27,2024-03-24,Pulpen,Pakaian,15,5000,75000,Makassar,"Transfer Bank"
+28,2024-05-08,Headset,ATK,9,300000,2700000,Surabaya,QRIS
+29,2024-06-15,Mouse,Elektronik,3,100000,300000,Makassar,Cash
+30,2024-01-15,Pulpen,Pakaian,4,5000,20000,Surabaya,"Kartu Kredit"
+31,2024-06-18,Laptop,Pakaian,14,8000000,112000000,Surabaya,QRIS
+32,2024-04-01,Mouse,ATK,12,100000,1200000,Bandung,QRIS
+33,2024-06-04,Pulpen,Pakaian,15,5000,75000,Makassar,Cash
+34,2024-01-11,Pulpen,Aksesoris,6,5000,30000,Jakarta,QRIS
+35,2024-02-18,Lainnya,ATK,5,100000,500000,Jakarta,QRIS
+36,2024-04-21,Keyboard,Elektronik,1,250000,250000,Jakarta,QRIS
+37,2024-02-07,Buku,Pakaian,13,75000,975000,Medan,Cash
+38,2024-01-22,Tas,ATK,11,200000,2200000,Jakarta,QRIS
+39,2024-04-04,Headset,Pakaian,14,300000,4200000,Surabaya,QRIS
+40,2024-04-11,Tas,Elektronik,8,200000,1600000,Medan,"Transfer Bank"
+41,2024-02-08,Headset,ATK,15,300000,4500000,Jakarta,QRIS
+42,2024-01-29,Buku,Aksesoris,9,75000,675000,Medan,Cash
+43,2024-01-17,Keyboard,Elektronik,7,250000,1750000,Medan,"Transfer Bank"
+44,2024-04-24,Lainnya,Aksesoris,11,100000,1100000,Surabaya,QRIS
+45,2024-02-29,Tas,Pakaian,7,200000,1400000,Jakarta,QRIS
+46,2024-03-01,Keyboard,Pakaian,6,250000,1500000,Jakarta,"Kartu Kredit"
+47,2024-01-25,Mouse,Elektronik,7,100000,700000,Bandung,"Transfer Bank"
+48,2024-06-10,Buku,Aksesoris,14,75000,1050000,Bandung,Cash
+49,2024-01-29,Pulpen,Elektronik,14,5000,70000,Surabaya,QRIS
+50,2024-02-05,Headset,Pakaian,8,300000,2400000,Surabaya,Cash
+51,2024-01-21,Pulpen,Pakaian,10,5000,50000,Bandung,"Transfer Bank"
+52,2024-02-19,Lainnya,ATK,1,100000,100000,Bandung,QRIS
+53,2024-04-23,Keyboard,Elektronik,2,250000,500000,Jakarta,QRIS
+54,2024-06-14,Laptop,ATK,8,8000000,64000000,Jakarta,QRIS
+55,2024-06-25,Lainnya,Elektronik,7,100000,700000,Jakarta,QRIS
+56,2024-06-16,Lainnya,Elektronik,9,100000,900000,Jakarta,QRIS
+57,2024-01-15,Buku,Pakaian,2,75000,150000,Medan,QRIS
+58,2024-03-19,Mouse,ATK,7,100000,700000,Bandung,QRIS
+59,2024-05-23,Lainnya,ATK,8,100000,800000,Jakarta,QRIS
+60,2024-03-04,Lainnya,Pakaian,7,100000,700000,Bandung,QRIS
+61,2024-03-10,Lainnya,Elektronik,2,100000,200000,Surabaya,QRIS
+62,2024-02-29,Laptop,Pakaian,13,8000000,104000000,Makassar,QRIS
+63,2024-05-16,Lainnya,Pakaian,10,100000,1000000,Surabaya,QRIS
+64,2024-03-08,Keyboard,Elektronik,14,250000,3500000,Makassar,Cash
+65,2024-06-09,Pulpen,Elektronik,14,5000,70000,Surabaya,QRIS
+66,2024-04-11,Lainnya,ATK,2,100000,200000,Jakarta,QRIS
+67,2024-03-20,Lainnya,Aksesoris,14,100000,1400000,Surabaya,"Kartu Kredit"
+68,2024-02-05,Headset,Pakaian,11,300000,3300000,Medan,"Transfer Bank"
+69,2024-06-25,Laptop,Aksesoris,10,8000000,80000000,Medan,QRIS
+70,2024-01-10,Laptop,Elektronik,4,8000000,32000000,Medan,"Kartu Kredit"
+71,2024-01-18,Mouse,ATK,6,100000,600000,Makassar,QRIS
+72,2024-01-22,Buku,ATK,1,75000,75000,Bandung,Cash
+73,2024-01-13,Lainnya,Elektronik,9,100000,900000,Bandung,QRIS
+74,2024-02-02,Keyboard,Aksesoris,10,250000,2500000,Surabaya,QRIS
+75,2024-05-22,Headset,Elektronik,10,300000,3000000,Surabaya,QRIS
+76,2024-06-05,Laptop,Pakaian,6,8000000,48000000,Bandung,"Kartu Kredit"
+77,2024-06-03,Mouse,ATK,1,100000,100000,Bandung,Cash
+78,2024-02-04,Laptop,Pakaian,11,8000000,88000000,Bandung,"Transfer Bank"
+79,2024-02-02,Laptop,Elektronik,9,8000000,72000000,Makassar,Cash
+80,2024-01-02,Headset,Elektronik,13,300000,3900000,Makassar,Cash
+81,2024-04-19,Pulpen,Aksesoris,5,5000,25000,Jakarta,QRIS
+82,2024-01-15,Keyboard,Elektronik,15,250000,3750000,Medan,"Transfer Bank"
+83,2024-05-25,Laptop,Pakaian,1,8000000,8000000,Surabaya,Cash
+84,2024-05-22,Keyboard,ATK,14,250000,3500000,Surabaya,QRIS
+85,2024-03-07,Mouse,ATK,2,100000,200000,Surabaya,Cash
+86,2024-01-27,Pulpen,ATK,15,5000,75000,Medan,Cash
+87,2024-03-10,Lainnya,Pakaian,14,100000,1400000,Jakarta,Cash
+88,2024-06-01,Buku,Aksesoris,12,75000,900000,Surabaya,QRIS
+89,2024-03-13,Lainnya,Elektronik,12,100000,1200000,Makassar,QRIS
+90,2024-06-19,Buku,Pakaian,13,75000,975000,Jakarta,Cash
+91,2024-02-10,Keyboard,Elektronik,6,250000,1500000,Surabaya,"Transfer Bank"
+92,2024-04-04,Pulpen,Pakaian,10,5000,50000,Medan,"Transfer Bank"
+93,2024-01-22,Mouse,Aksesoris,14,100000,1400000,Jakarta,"Kartu Kredit"
+94,2024-03-26,Pulpen,Aksesoris,4,5000,20000,Jakarta,QRIS
+95,2024-04-04,Lainnya,ATK,3,100000,300000,Medan,Cash
+96,2024-01-11,Tas,ATK,2,200000,400000,Medan,Cash
+97,2024-01-11,Laptop,Aksesoris,12,8000000,96000000,Jakarta,QRIS
+98,2024-04-19,Headset,Pakaian,7,300000,2100000,Makassar,QRIS
+99,2024-01-11,Keyboard,ATK,9,250000,2250000,Makassar,QRIS
+100,2024-03-30,Headset,ATK,3,300000,900000,Medan,"Kartu Kredit"
+101,2024-03-11,Lainnya,Elektronik,9,100000,900000,Medan,"Kartu Kredit"
+102,2024-05-19,Buku,Elektronik,3,75000,225000,Surabaya,"Kartu Kredit"
+103,2024-03-10,Mouse,Elektronik,13,100000,1300000,Bandung,QRIS
+104,2024-06-10,Headset,Elektronik,7,300000,2100000,Surabaya,Cash
+105,2024-02-23,Keyboard,ATK,1,250000,250000,Surabaya,Cash
+106,2024-06-02,Buku,Elektronik,13,75000,975000,Makassar,QRIS
+107,2024-02-19,Mouse,Elektronik,2,100000,200000,Surabaya,"Transfer Bank"
+108,2024-05-25,Laptop,Elektronik,3,8000000,24000000,Makassar,QRIS
+109,2024-06-07,Buku,Elektronik,2,75000,150000,Jakarta,"Transfer Bank"
+110,2024-02-22,Keyboard,Elektronik,11,250000,2750000,Jakarta,QRIS
+111,2024-03-11,Laptop,Elektronik,12,8000000,96000000,Medan,QRIS
+112,2024-04-13,Lainnya,Aksesoris,10,100000,1000000,Bandung,QRIS
+113,2024-05-11,Pulpen,Elektronik,11,5000,55000,Jakarta,Cash
+114,2024-04-12,Mouse,Elektronik,9,100000,900000,Medan,QRIS
+115,2024-06-05,Laptop,Aksesoris,7,8000000,56000000,Jakarta,"Transfer Bank"
+116,2024-01-25,Keyboard,Pakaian,13,250000,3250000,Surabaya,"Transfer Bank"
+117,2024-02-10,Mouse,Elektronik,15,100000,1500000,Makassar,QRIS
+118,2024-02-15,Keyboard,Aksesoris,13,250000,3250000,Bandung,QRIS
+119,2024-06-23,Lainnya,Elektronik,7,100000,700000,Surabaya,Cash
+120,2024-01-04,Headset,Pakaian,6,300000,1800000,Medan,QRIS
+121,2024-03-17,Buku,ATK,5,75000,375000,Bandung,"Transfer Bank"
+122,2024-06-28,Pulpen,Elektronik,11,5000,55000,Jakarta,"Transfer Bank"
+123,2024-06-29,Buku,Aksesoris,1,75000,75000,Surabaya,"Transfer Bank"
+124,2024-06-12,Tas,Elektronik,1,200000,200000,Medan,Cash
+125,2024-01-23,Lainnya,Elektronik,6,100000,600000,Medan,"Transfer Bank"
+126,2024-02-21,Headset,Aksesoris,1,300000,300000,Bandung,Cash
+127,2024-01-28,Lainnya,Pakaian,5,100000,500000,Makassar,QRIS
+128,2024-06-15,Laptop,ATK,9,8000000,72000000,Bandung,Cash
+129,2024-01-16,Pulpen,Aksesoris,6,5000,30000,Surabaya,QRIS
+130,2024-01-16,Lainnya,ATK,6,100000,600000,Medan,"Transfer Bank"
+131,2024-04-29,Lainnya,ATK,9,100000,900000,Bandung,QRIS
+132,2024-06-24,Mouse,Pakaian,8,100000,800000,Bandung,QRIS
+133,2024-01-01,Laptop,Aksesoris,8,8000000,64000000,Jakarta,Cash
+134,2024-01-17,Lainnya,Elektronik,6,100000,600000,Surabaya,"Kartu Kredit"
+135,2024-01-03,Keyboard,Pakaian,12,250000,3000000,Medan,"Kartu Kredit"
+136,2024-03-11,Mouse,ATK,9,100000,900000,Medan,QRIS
+137,2024-01-09,Laptop,ATK,9,8000000,72000000,Bandung,QRIS
+138,2024-05-06,Mouse,Elektronik,6,100000,600000,Jakarta,"Transfer Bank"
+139,2024-03-12,Tas,Aksesoris,1,200000,200000,Jakarta,"Kartu Kredit"
+140,2024-02-01,Headset,Aksesoris,11,300000,3300000,Makassar,QRIS
+141,2024-03-07,Headset,Aksesoris,3,300000,900000,Jakarta,"Transfer Bank"
+142,2024-01-09,Mouse,ATK,14,100000,1400000,Jakarta,QRIS
+143,2024-05-27,Headset,Elektronik,13,300000,3900000,Jakarta,"Transfer Bank"
+144,2024-04-25,Pulpen,Pakaian,9,5000,45000,Medan,QRIS
+145,2024-04-14,Headset,Pakaian,13,300000,3900000,Medan,QRIS
+146,2024-01-30,Pulpen,ATK,1,5000,5000,Surabaya,QRIS
+147,2024-05-10,Laptop,Pakaian,4,8000000,32000000,Makassar,QRIS
+148,2024-05-14,Lainnya,Aksesoris,6,100000,600000,Surabaya,"Transfer Bank"
+149,2024-02-16,Lainnya,ATK,2,100000,200000,Surabaya,"Transfer Bank"
+150,2024-04-03,Keyboard,Pakaian,12,250000,3000000,Surabaya,QRIS
+151,2024-03-16,Pulpen,Aksesoris,14,5000,70000,Bandung,Cash
+152,2024-04-22,Pulpen,Pakaian,8,5000,40000,Bandung,"Transfer Bank"
+153,2024-05-18,Laptop,Elektronik,6,8000000,48000000,Jakarta,QRIS
+154,2024-03-06,Laptop,Aksesoris,15,8000000,120000000,Makassar,"Transfer Bank"
+155,2024-01-27,Mouse,Aksesoris,3,100000,300000,Jakarta,QRIS
+156,2024-02-14,Mouse,Elektronik,8,100000,800000,Surabaya,QRIS
+157,2024-01-04,Mouse,Pakaian,1,100000,100000,Medan,"Kartu Kredit"
+158,2024-04-19,Headset,ATK,2,300000,600000,Surabaya,"Kartu Kredit"
+159,2024-02-25,Mouse,ATK,3,100000,300000,Medan,"Transfer Bank"
+160,2024-05-12,Pulpen,Elektronik,15,5000,75000,Makassar,QRIS
+161,2024-05-25,Headset,Aksesoris,8,300000,2400000,Makassar,QRIS
+162,2024-05-19,Tas,Elektronik,12,200000,2400000,Jakarta,Cash
+163,2024-02-21,Keyboard,Pakaian,9,250000,2250000,Surabaya,Cash
+164,2024-04-07,Lainnya,Aksesoris,4,100000,400000,Bandung,QRIS
+165,2024-03-18,Tas,Elektronik,1,200000,200000,Medan,QRIS
+166,2024-03-05,Lainnya,Pakaian,1,100000,100000,Makassar,Cash
+167,2024-03-17,Keyboard,Elektronik,2,250000,500000,Medan,"Kartu Kredit"
+168,2024-03-31,Pulpen,ATK,14,5000,70000,Jakarta,QRIS
+169,2024-04-11,Laptop,Elektronik,3,8000000,24000000,Makassar,QRIS
+170,2024-05-06,Tas,Aksesoris,1,200000,200000,Surabaya,QRIS
+171,2024-01-03,Tas,ATK,15,200000,3000000,Surabaya,QRIS
+172,2024-06-16,Headset,Elektronik,4,300000,1200000,Surabaya,"Transfer Bank"
+173,2024-03-18,Mouse,Pakaian,13,100000,1300000,Makassar,Cash
+174,2024-06-27,Lainnya,Aksesoris,5,100000,500000,Medan,"Transfer Bank"
+175,2024-03-19,Tas,Aksesoris,5,200000,1000000,Medan,QRIS
+176,2024-04-22,Buku,Elektronik,2,75000,150000,Medan,"Transfer Bank"
+177,2024-03-05,Lainnya,Aksesoris,11,100000,1100000,Makassar,Cash
+178,2024-03-01,Keyboard,Aksesoris,7,250000,1750000,Surabaya,QRIS
+179,2024-05-12,Lainnya,Aksesoris,1,100000,100000,Jakarta,QRIS
+180,2024-04-28,Tas,Aksesoris,4,200000,800000,Jakarta,QRIS
+181,2024-03-25,Mouse,Aksesoris,14,100000,1400000,Jakarta,QRIS
+182,2024-06-14,Mouse,ATK,4,100000,400000,Jakarta,"Kartu Kredit"
+183,2024-05-27,Keyboard,Aksesoris,14,250000,3500000,Surabaya,Cash
+184,2024-06-19,Pulpen,Aksesoris,7,5000,35000,Medan,"Transfer Bank"
+185,2024-01-13,Buku,Elektronik,15,75000,1125000,Jakarta,Cash
+186,2024-05-01,Mouse,Pakaian,9,100000,900000,Jakarta,"Transfer Bank"
+187,2024-04-15,Headset,ATK,1,300000,300000,Surabaya,QRIS
+188,2024-04-16,Pulpen,Aksesoris,8,5000,40000,Medan,QRIS
+189,2024-05-16,Mouse,ATK,4,100000,400000,Surabaya,"Kartu Kredit"
+190,2024-06-17,Laptop,Elektronik,7,8000000,56000000,Surabaya,Cash
+191,2024-03-19,Laptop,Elektronik,6,8000000,48000000,Medan,QRIS
+192,2024-05-23,Buku,Aksesoris,1,75000,75000,Medan,QRIS
+193,2024-01-22,Buku,ATK,3,75000,225000,Medan,QRIS
+194,2024-01-10,Pulpen,ATK,14,5000,70000,Bandung,"Kartu Kredit"
+195,2024-01-07,Keyboard,ATK,9,250000,2250000,Jakarta,Cash
+196,2024-02-28,Keyboard,Elektronik,2,250000,500000,Medan,"Transfer Bank"
+197,2024-04-12,Mouse,Aksesoris,7,100000,700000,Bandung,Cash
+198,2024-05-20,Laptop,Pakaian,12,8000000,96000000,Makassar,QRIS
+199,2024-03-10,Buku,Aksesoris,4,75000,300000,Jakarta,"Transfer Bank"
+200,2024-03-16,Laptop,Aksesoris,13,8000000,104000000,Bandung,QRIS
+201,2024-04-23,Laptop,Elektronik,11,8000000,88000000,Jakarta,Cash
+202,2024-03-24,Tas,ATK,3,200000,600000,Makassar,Cash
+203,2024-04-16,Pulpen,Elektronik,6,5000,30000,Makassar,QRIS
+204,2024-02-26,Pulpen,Elektronik,4,5000,20000,Medan,"Transfer Bank"
+205,2024-02-17,Tas,Elektronik,2,200000,400000,Surabaya,"Transfer Bank"
+206,2024-01-17,Buku,Aksesoris,11,75000,825000,Surabaya,"Kartu Kredit"
+207,2024-01-14,Lainnya,ATK,11,100000,1100000,Surabaya,QRIS
+208,2024-06-21,Keyboard,Aksesoris,5,250000,1250000,Surabaya,"Transfer Bank"
+209,2024-04-28,Laptop,Aksesoris,13,8000000,104000000,Surabaya,QRIS
+210,2024-02-27,Headset,Pakaian,2,300000,600000,Surabaya,QRIS
+211,2024-01-15,Pulpen,Aksesoris,12,5000,60000,Bandung,QRIS
+212,2024-02-29,Headset,Elektronik,7,300000,2100000,Bandung,QRIS
+213,2024-01-27,Keyboard,Aksesoris,1,250000,250000,Medan,QRIS
+214,2024-05-04,Lainnya,Pakaian,14,100000,1400000,Bandung,"Transfer Bank"
+215,2024-02-29,Tas,Elektronik,5,200000,1000000,Medan,Cash
+216,2024-03-09,Pulpen,Elektronik,10,5000,50000,Bandung,QRIS
+217,2024-02-16,Lainnya,Elektronik,5,100000,500000,Makassar,"Transfer Bank"
+218,2024-03-07,Mouse,ATK,11,100000,1100000,Surabaya,Cash
+219,2024-04-21,Mouse,Aksesoris,2,100000,200000,Jakarta,QRIS
+220,2024-06-13,Headset,Pakaian,1,300000,300000,Medan,QRIS
+221,2024-06-21,Mouse,Aksesoris,3,100000,300000,Makassar,"Transfer Bank"
+222,2024-05-23,Keyboard,Pakaian,6,250000,1500000,Makassar,Cash
+223,2024-04-05,Lainnya,Pakaian,2,100000,200000,Medan,"Kartu Kredit"
+224,2024-06-03,Keyboard,Elektronik,5,250000,1250000,Bandung,Cash
+225,2024-06-01,Tas,Elektronik,7,200000,1400000,Surabaya,QRIS
+226,2024-01-24,Pulpen,Aksesoris,4,5000,20000,Surabaya,QRIS
+227,2024-03-01,Laptop,Pakaian,15,8000000,120000000,Bandung,Cash
+228,2024-01-14,Laptop,Elektronik,9,8000000,72000000,Medan,"Kartu Kredit"
+229,2024-02-15,Mouse,Elektronik,4,100000,400000,Surabaya,QRIS
+230,2024-04-10,Mouse,Aksesoris,2,100000,200000,Jakarta,"Transfer Bank"
+231,2024-04-15,Laptop,Pakaian,11,8000000,88000000,Surabaya,QRIS
+232,2024-01-02,Pulpen,Pakaian,10,5000,50000,Makassar,"Transfer Bank"
+233,2024-01-10,Mouse,Pakaian,13,100000,1300000,Medan,Cash
+234,2024-02-18,Headset,Elektronik,13,300000,3900000,Surabaya,QRIS
+235,2024-01-14,Mouse,ATK,6,100000,600000,Medan,QRIS
+236,2024-04-08,Buku,Elektronik,11,75000,825000,Jakarta,Cash
+237,2024-03-18,Buku,Elektronik,3,75000,225000,Medan,"Kartu Kredit"
+238,2024-06-12,Headset,Aksesoris,3,300000,900000,Makassar,Cash
+239,2024-02-21,Headset,ATK,15,300000,4500000,Makassar,Cash
+240,2024-02-09,Mouse,ATK,5,100000,500000,Makassar,"Transfer Bank"
+241,2024-01-22,Tas,Elektronik,15,200000,3000000,Jakarta,"Transfer Bank"
+242,2024-04-05,Lainnya,Elektronik,12,100000,1200000,Jakarta,"Transfer Bank"
+243,2024-05-26,Lainnya,Pakaian,3,100000,300000,Makassar,Cash
+244,2024-02-18,Headset,Aksesoris,9,300000,2700000,Jakarta,QRIS
+245,2024-05-06,Tas,Pakaian,7,200000,1400000,Jakarta,QRIS
+246,2024-01-07,Headset,Pakaian,12,300000,3600000,Makassar,QRIS
+247,2024-02-27,Headset,Aksesoris,4,300000,1200000,Surabaya,Cash
+248,2024-04-27,Laptop,Aksesoris,15,8000000,120000000,Makassar,"Transfer Bank"
+249,2024-06-25,Buku,ATK,1,75000,75000,Surabaya,"Transfer Bank"
+250,2024-06-08,Headset,Aksesoris,11,300000,3300000,Makassar,QRIS
+251,2024-03-12,Mouse,Pakaian,2,100000,200000,Surabaya,QRIS
+252,2024-03-22,Keyboard,Aksesoris,8,250000,2000000,Medan,"Kartu Kredit"
+253,2024-03-04,Keyboard,Elektronik,7,250000,1750000,Surabaya,Cash
+254,2024-02-29,Laptop,Elektronik,12,8000000,96000000,Bandung,QRIS
+255,2024-01-31,Pulpen,ATK,4,5000,20000,Bandung,QRIS
+256,2024-02-03,Buku,Pakaian,1,75000,75000,Surabaya,QRIS
+257,2024-05-18,Pulpen,Aksesoris,2,5000,10000,Medan,QRIS
+258,2024-03-02,Laptop,Pakaian,15,8000000,120000000,Makassar,QRIS
+259,2024-02-12,Keyboard,ATK,12,250000,3000000,Makassar,QRIS
+260,2024-05-15,Tas,Aksesoris,4,200000,800000,Surabaya,"Transfer Bank"
+261,2024-02-16,Laptop,Elektronik,5,8000000,40000000,Medan,"Transfer Bank"
+262,2024-06-17,Laptop,Pakaian,13,8000000,104000000,Makassar,QRIS
+263,2024-04-12,Mouse,ATK,13,100000,1300000,Bandung,QRIS
+264,2024-04-28,Buku,Aksesoris,11,75000,825000,Medan,Cash
+265,2024-06-11,Mouse,Pakaian,9,100000,900000,Makassar,QRIS
+266,2024-05-12,Buku,Pakaian,11,75000,825000,Jakarta,"Transfer Bank"
+267,2024-04-08,Buku,Aksesoris,8,75000,600000,Jakarta,QRIS
+268,2024-06-06,Keyboard,Pakaian,9,250000,2250000,Jakarta,"Transfer Bank"
+269,2024-06-21,Laptop,Aksesoris,15,8000000,120000000,Surabaya,QRIS
+270,2024-04-01,Laptop,Aksesoris,4,8000000,32000000,Jakarta,QRIS
+271,2024-01-20,Mouse,Aksesoris,7,100000,700000,Jakarta,QRIS
+272,2024-01-18,Laptop,Elektronik,7,8000000,56000000,Bandung,Cash
+273,2024-04-28,Laptop,Aksesoris,5,8000000,40000000,Bandung,"Transfer Bank"
+274,2024-05-26,Keyboard,ATK,7,250000,1750000,Jakarta,Cash
+275,2024-04-25,Buku,ATK,8,75000,600000,Jakarta,Cash
+276,2024-03-17,Laptop,ATK,12,8000000,96000000,Makassar,"Kartu Kredit"
+277,2024-01-23,Laptop,Elektronik,1,8000000,8000000,Makassar,Cash
+278,2024-05-02,Lainnya,Aksesoris,5,100000,500000,Makassar,"Transfer Bank"
+279,2024-03-23,Buku,Aksesoris,15,75000,1125000,Makassar,QRIS
+280,2024-06-09,Pulpen,Elektronik,11,5000,55000,Makassar,"Transfer Bank"
+281,2024-03-09,Buku,ATK,11,75000,825000,Medan,Cash
+282,2024-04-21,Keyboard,Aksesoris,8,250000,2000000,Jakarta,"Kartu Kredit"
+283,2024-05-24,Keyboard,ATK,4,250000,1000000,Makassar,QRIS
+284,2024-02-23,Laptop,Elektronik,7,8000000,56000000,Surabaya,"Transfer Bank"
+285,2024-02-18,Headset,ATK,8,300000,2400000,Surabaya,Cash
+286,2024-05-28,Tas,Elektronik,11,200000,2200000,Jakarta,QRIS
+287,2024-05-08,Buku,ATK,4,75000,300000,Medan,QRIS
+288,2024-02-29,Buku,Aksesoris,12,75000,900000,Bandung,"Transfer Bank"
+289,2024-05-16,Buku,Elektronik,9,75000,675000,Bandung,QRIS
+290,2024-03-29,Buku,Aksesoris,4,75000,300000,Surabaya,QRIS
+291,2024-06-19,Laptop,ATK,15,8000000,120000000,Bandung,QRIS
+292,2024-04-18,Mouse,Pakaian,15,100000,1500000,Makassar,Cash
+293,2024-03-11,Headset,Aksesoris,13,300000,3900000,Bandung,QRIS
+294,2024-04-24,Tas,Elektronik,13,200000,2600000,Bandung,QRIS
+295,2024-01-22,Headset,Elektronik,15,300000,4500000,Medan,Cash
+296,2024-02-03,Lainnya,Elektronik,4,100000,400000,Makassar,QRIS
+297,2024-03-07,Laptop,Elektronik,2,8000000,16000000,Bandung,QRIS
+298,2024-02-11,Tas,Aksesoris,7,200000,1400000,Medan,QRIS
+299,2024-01-09,Mouse,Aksesoris,4,100000,400000,Surabaya,"Kartu Kredit"
+300,2024-06-19,Headset,Aksesoris,3,300000,900000,Makassar,QRIS
+301,2024-06-29,Laptop,Pakaian,8,8000000,64000000,Medan,Cash
+302,2024-01-22,Mouse,Pakaian,15,100000,1500000,Makassar,QRIS
+303,2024-03-12,Keyboard,ATK,3,250000,750000,Surabaya,QRIS
+304,2024-02-28,Tas,Elektronik,15,200000,3000000,Surabaya,QRIS
+305,2024-03-20,Pulpen,Pakaian,11,5000,55000,Surabaya,"Kartu Kredit"
+306,2024-01-14,Mouse,Aksesoris,7,100000,700000,Surabaya,QRIS
+307,2024-03-23,Buku,ATK,10,75000,750000,Makassar,"Transfer Bank"
+308,2024-04-07,Headset,ATK,1,300000,300000,Bandung,"Transfer Bank"
+309,2024-05-03,Laptop,Aksesoris,6,8000000,48000000,Jakarta,"Kartu Kredit"
+310,2024-03-03,Tas,ATK,9,200000,1800000,Surabaya,QRIS
+311,2024-03-08,Laptop,Elektronik,5,8000000,40000000,Jakarta,"Kartu Kredit"
+312,2024-04-16,Tas,Aksesoris,4,200000,800000,Surabaya,QRIS
+313,2024-05-02,Laptop,Aksesoris,6,8000000,48000000,Makassar,"Transfer Bank"
+314,2024-03-12,Headset,ATK,13,300000,3900000,Makassar,"Transfer Bank"
+315,2024-01-28,Keyboard,Aksesoris,10,250000,2500000,Surabaya,Cash
+316,2024-06-21,Keyboard,Elektronik,9,250000,2250000,Jakarta,"Transfer Bank"
+317,2024-06-19,Laptop,Pakaian,2,8000000,16000000,Bandung,Cash
+318,2024-04-29,Pulpen,Elektronik,6,5000,30000,Bandung,Cash
+319,2024-05-31,Lainnya,Elektronik,15,100000,1500000,Surabaya,QRIS
+320,2024-03-12,Tas,ATK,11,200000,2200000,Makassar,QRIS
+321,2024-04-04,Headset,Elektronik,14,300000,4200000,Medan,QRIS
+322,2024-02-21,Buku,Elektronik,3,75000,225000,Surabaya,QRIS
+323,2024-04-22,Tas,ATK,4,200000,800000,Jakarta,QRIS
+324,2024-04-06,Laptop,ATK,8,8000000,64000000,Makassar,"Kartu Kredit"
+325,2024-05-13,Mouse,Elektronik,9,100000,900000,Jakarta,QRIS
+326,2024-05-11,Headset,Pakaian,9,300000,2700000,Jakarta,QRIS
+327,2024-01-24,Buku,Elektronik,8,75000,600000,Surabaya,"Transfer Bank"
+328,2024-04-21,Pulpen,Pakaian,11,5000,55000,Jakarta,QRIS
+329,2024-03-14,Lainnya,ATK,8,100000,800000,Surabaya,"Transfer Bank"
+330,2024-01-18,Laptop,Aksesoris,8,8000000,64000000,Makassar,Cash
+331,2024-01-09,Keyboard,ATK,1,250000,250000,Jakarta,"Transfer Bank"
+332,2024-03-13,Tas,ATK,4,200000,800000,Makassar,QRIS
+333,2024-03-08,Lainnya,Elektronik,15,100000,1500000,Bandung,QRIS
+334,2024-01-01,Buku,ATK,4,75000,300000,Surabaya,QRIS
+335,2024-01-25,Keyboard,Pakaian,1,250000,250000,Jakarta,QRIS
+336,2024-05-07,Laptop,Aksesoris,15,8000000,120000000,Makassar,QRIS
+337,2024-05-27,Pulpen,ATK,6,5000,30000,Surabaya,QRIS
+338,2024-02-28,Lainnya,Aksesoris,12,100000,1200000,Bandung,QRIS
+339,2024-05-08,Pulpen,Elektronik,11,5000,55000,Makassar,"Transfer Bank"
+340,2024-04-29,Tas,Pakaian,4,200000,800000,Jakarta,QRIS
+341,2024-05-08,Pulpen,ATK,6,5000,30000,Bandung,"Kartu Kredit"
+342,2024-03-19,Laptop,Aksesoris,15,8000000,120000000,Jakarta,QRIS
+343,2024-06-28,Tas,Pakaian,1,200000,200000,Surabaya,"Kartu Kredit"
+344,2024-01-22,Keyboard,Pakaian,5,250000,1250000,Medan,QRIS
+345,2024-04-01,Laptop,Elektronik,8,8000000,64000000,Makassar,QRIS
+346,2024-05-04,Mouse,ATK,14,100000,1400000,Surabaya,QRIS
+347,2024-02-11,Lainnya,Aksesoris,2,100000,200000,Jakarta,QRIS
+348,2024-01-26,Tas,Elektronik,7,200000,1400000,Bandung,Cash
+349,2024-06-13,Mouse,Pakaian,15,100000,1500000,Surabaya,Cash
+350,2024-01-05,Laptop,Elektronik,15,8000000,120000000,Surabaya,Cash
+351,2024-03-11,Laptop,Pakaian,8,8000000,64000000,Surabaya,QRIS
+352,2024-04-16,Tas,ATK,6,200000,1200000,Bandung,QRIS
+353,2024-03-24,Headset,ATK,3,300000,900000,Makassar,Cash
+354,2024-04-01,Keyboard,Pakaian,13,250000,3250000,Jakarta,QRIS
+355,2024-05-10,Tas,Pakaian,8,200000,1600000,Jakarta,QRIS
+356,2024-03-16,Laptop,Elektronik,4,8000000,32000000,Medan,Cash
+357,2024-05-10,Lainnya,Aksesoris,6,100000,600000,Medan,QRIS
+358,2024-06-24,Tas,Aksesoris,3,200000,600000,Bandung,Cash
+359,2024-02-14,Laptop,Elektronik,11,8000000,88000000,Jakarta,"Transfer Bank"
+360,2024-02-29,Pulpen,Elektronik,13,5000,65000,Jakarta,QRIS
+361,2024-04-23,Tas,Elektronik,15,200000,3000000,Jakarta,QRIS
+362,2024-03-02,Laptop,Pakaian,1,8000000,8000000,Makassar,QRIS
+363,2024-06-26,Buku,Elektronik,12,75000,900000,Medan,Cash
+364,2024-01-29,Keyboard,ATK,4,250000,1000000,Bandung,QRIS
+365,2024-02-02,Pulpen,Elektronik,6,5000,30000,Bandung,"Kartu Kredit"
+366,2024-06-23,Tas,Pakaian,11,200000,2200000,Makassar,"Transfer Bank"
+367,2024-06-02,Lainnya,Aksesoris,13,100000,1300000,Makassar,"Transfer Bank"
+368,2024-04-21,Keyboard,Aksesoris,1,250000,250000,Jakarta,QRIS
+369,2024-02-01,Laptop,Pakaian,9,8000000,72000000,Bandung,Cash
+370,2024-04-27,Mouse,Pakaian,11,100000,1100000,Bandung,"Transfer Bank"
+371,2024-04-18,Pulpen,Elektronik,4,5000,20000,Surabaya,QRIS
+372,2024-04-14,Headset,Aksesoris,5,300000,1500000,Bandung,QRIS
+373,2024-01-28,Keyboard,Elektronik,8,250000,2000000,Jakarta,"Transfer Bank"
+374,2024-04-13,Pulpen,Elektronik,10,5000,50000,Jakarta,QRIS
+375,2024-03-20,Pulpen,Pakaian,2,5000,10000,Surabaya,"Kartu Kredit"
+376,2024-02-03,Headset,Aksesoris,11,300000,3300000,Medan,"Kartu Kredit"
+377,2024-03-20,Keyboard,Aksesoris,13,250000,3250000,Jakarta,QRIS
+378,2024-04-22,Mouse,Aksesoris,9,100000,900000,Bandung,"Kartu Kredit"
+379,2024-02-06,Pulpen,Pakaian,12,5000,60000,Medan,QRIS
+380,2024-01-13,Tas,Aksesoris,8,200000,1600000,Medan,QRIS
+381,2024-05-01,Mouse,Elektronik,15,100000,1500000,Jakarta,Cash
+382,2024-02-02,Lainnya,Pakaian,14,100000,1400000,Bandung,Cash
+383,2024-02-28,Tas,Elektronik,7,200000,1400000,Surabaya,"Kartu Kredit"
+384,2024-06-09,Keyboard,Aksesoris,7,250000,1750000,Medan,QRIS
+385,2024-05-02,Laptop,Elektronik,3,8000000,24000000,Bandung,"Transfer Bank"
+386,2024-04-27,Tas,Elektronik,2,200000,400000,Jakarta,QRIS
+387,2024-06-25,Headset,Pakaian,8,300000,2400000,Jakarta,"Transfer Bank"
+388,2024-01-14,Tas,Elektronik,8,200000,1600000,Surabaya,QRIS
+389,2024-05-08,Pulpen,ATK,3,5000,15000,Medan,QRIS
+390,2024-03-13,Laptop,Aksesoris,14,8000000,112000000,Surabaya,Cash
+391,2024-03-11,Pulpen,Pakaian,4,5000,20000,Medan,QRIS
+392,2024-06-16,Keyboard,Aksesoris,7,250000,1750000,Makassar,Cash
+393,2024-04-11,Pulpen,Aksesoris,15,5000,75000,Medan,QRIS
+394,2024-06-27,Headset,Pakaian,3,300000,900000,Jakarta,Cash
+395,2024-03-29,Lainnya,Elektronik,12,100000,1200000,Bandung,QRIS
+396,2024-03-26,Mouse,ATK,2,100000,200000,Makassar,QRIS
+397,2024-04-05,Mouse,Pakaian,2,100000,200000,Medan,QRIS
+398,2024-02-25,Laptop,Elektronik,4,8000000,32000000,Makassar,QRIS
+399,2024-01-10,Tas,ATK,13,200000,2600000,Medan,QRIS
+400,2024-03-27,Buku,Aksesoris,4,75000,300000,Bandung,Cash
+401,2024-04-04,Headset,Aksesoris,7,300000,2100000,Makassar,"Transfer Bank"
+402,2024-06-18,Buku,Elektronik,15,75000,1125000,Surabaya,QRIS
+403,2024-03-29,Keyboard,Pakaian,7,250000,1750000,Makassar,"Kartu Kredit"
+404,2024-06-08,Mouse,Aksesoris,2,100000,200000,Jakarta,QRIS
+405,2024-02-15,Pulpen,Aksesoris,7,5000,35000,Jakarta,"Kartu Kredit"
+406,2024-06-05,Headset,Elektronik,7,300000,2100000,Jakarta,QRIS
+407,2024-01-20,Keyboard,Elektronik,12,250000,3000000,Bandung,Cash
+408,2024-05-30,Pulpen,Aksesoris,1,5000,5000,Medan,QRIS
+409,2024-02-20,Mouse,Pakaian,8,100000,800000,Medan,QRIS
+410,2024-03-14,Lainnya,Aksesoris,9,100000,900000,Surabaya,QRIS
+411,2024-01-28,Headset,Aksesoris,7,300000,2100000,Jakarta,QRIS
+412,2024-01-15,Mouse,Elektronik,11,100000,1100000,Jakarta,QRIS
+413,2024-01-18,Tas,Aksesoris,9,200000,1800000,Medan,QRIS
+414,2024-01-05,Buku,Aksesoris,2,75000,150000,Makassar,"Kartu Kredit"
+415,2024-02-24,Buku,Elektronik,15,75000,1125000,Makassar,QRIS
+416,2024-03-15,Mouse,ATK,15,100000,1500000,Jakarta,QRIS
+417,2024-01-27,Keyboard,ATK,13,250000,3250000,Medan,QRIS
+418,2024-06-03,Buku,Elektronik,6,75000,450000,Bandung,"Transfer Bank"
+419,2024-05-11,Pulpen,Elektronik,13,5000,65000,Surabaya,"Transfer Bank"
+420,2024-01-04,Lainnya,ATK,10,100000,1000000,Surabaya,QRIS
+421,2024-05-01,Mouse,Pakaian,14,100000,1400000,Bandung,QRIS
+422,2024-03-31,Mouse,Aksesoris,9,100000,900000,Bandung,QRIS
+423,2024-04-09,Mouse,Elektronik,8,100000,800000,Surabaya,"Transfer Bank"
+424,2024-06-02,Keyboard,ATK,9,250000,2250000,Jakarta,QRIS
+425,2024-03-23,Pulpen,ATK,12,5000,60000,Makassar,Cash
+426,2024-05-11,Pulpen,Pakaian,13,5000,65000,Surabaya,QRIS
+427,2024-01-09,Laptop,Aksesoris,14,8000000,112000000,Bandung,"Transfer Bank"
+428,2024-01-10,Headset,Pakaian,2,300000,600000,Bandung,QRIS
+429,2024-01-17,Lainnya,ATK,10,100000,1000000,Makassar,Cash
+430,2024-04-08,Keyboard,Pakaian,15,250000,3750000,Makassar,"Transfer Bank"
+431,2024-05-16,Buku,Elektronik,5,75000,375000,Makassar,Cash
+432,2024-04-15,Buku,Elektronik,4,75000,300000,Makassar,QRIS
+433,2024-01-06,Headset,Elektronik,14,300000,4200000,Bandung,"Kartu Kredit"
+434,2024-01-16,Headset,Pakaian,1,300000,300000,Jakarta,"Transfer Bank"
+435,2024-04-16,Buku,Elektronik,5,75000,375000,Jakarta,QRIS
+436,2024-05-14,Keyboard,ATK,11,250000,2750000,Makassar,QRIS
+437,2024-02-29,Buku,Pakaian,11,75000,825000,Medan,"Transfer Bank"
+438,2024-02-17,Pulpen,Pakaian,14,5000,70000,Makassar,Cash
+439,2024-03-30,Tas,Aksesoris,7,200000,1400000,Surabaya,"Transfer Bank"
+440,2024-03-23,Laptop,Aksesoris,11,8000000,88000000,Surabaya,Cash
+441,2024-06-15,Pulpen,ATK,8,5000,40000,Surabaya,"Transfer Bank"
+442,2024-03-07,Buku,ATK,2,75000,150000,Medan,QRIS
+443,2024-06-18,Keyboard,Elektronik,7,250000,1750000,Bandung,"Transfer Bank"
+444,2024-02-24,Headset,Elektronik,7,300000,2100000,Bandung,"Transfer Bank"
+445,2024-05-31,Keyboard,Pakaian,3,250000,750000,Medan,Cash
+446,2024-06-22,Buku,Aksesoris,4,75000,300000,Jakarta,QRIS
+447,2024-02-26,Keyboard,Elektronik,13,250000,3250000,Makassar,QRIS
+448,2024-03-14,Laptop,Elektronik,11,8000000,88000000,Surabaya,"Kartu Kredit"
+449,2024-05-10,Tas,Pakaian,1,200000,200000,Surabaya,"Transfer Bank"
+450,2024-01-23,Buku,Elektronik,7,75000,525000,Jakarta,QRIS
+451,2024-05-10,Keyboard,Aksesoris,12,250000,3000000,Bandung,Cash
+452,2024-01-14,Keyboard,Elektronik,7,250000,1750000,Medan,QRIS
+453,2024-05-06,Headset,Aksesoris,6,300000,1800000,Bandung,QRIS
+454,2024-04-24,Buku,ATK,5,75000,375000,Jakarta,"Kartu Kredit"
+455,2024-06-22,Lainnya,Pakaian,2,100000,200000,Bandung,Cash
+456,2024-05-14,Laptop,Aksesoris,4,8000000,32000000,Makassar,Cash
+457,2024-01-06,Laptop,Aksesoris,3,8000000,24000000,Medan,Cash
+458,2024-02-14,Lainnya,Pakaian,9,100000,900000,Bandung,"Transfer Bank"
+459,2024-06-06,Keyboard,Elektronik,3,250000,750000,Bandung,QRIS
+460,2024-03-24,Lainnya,Pakaian,14,100000,1400000,Surabaya,QRIS
+461,2024-02-14,Tas,ATK,7,200000,1400000,Bandung,"Kartu Kredit"
+462,2024-05-01,Lainnya,Pakaian,3,100000,300000,Bandung,QRIS
+463,2024-02-02,Headset,Elektronik,10,300000,3000000,Surabaya,"Transfer Bank"
+464,2024-06-21,Pulpen,Aksesoris,15,5000,75000,Bandung,QRIS
+465,2024-01-16,Laptop,ATK,13,8000000,104000000,Bandung,"Transfer Bank"
+466,2024-05-22,Lainnya,Aksesoris,5,100000,500000,Medan,"Kartu Kredit"
+467,2024-03-30,Mouse,Aksesoris,4,100000,400000,Bandung,Cash
+468,2024-02-05,Lainnya,Elektronik,15,100000,1500000,Surabaya,"Transfer Bank"
+469,2024-06-26,Mouse,Pakaian,10,100000,1000000,Medan,QRIS
+470,2024-05-06,Pulpen,Elektronik,14,5000,70000,Medan,"Transfer Bank"
+471,2024-05-08,Keyboard,ATK,2,250000,500000,Jakarta,QRIS
+472,2024-06-12,Tas,Elektronik,15,200000,3000000,Medan,QRIS
+473,2024-06-09,Mouse,ATK,1,100000,100000,Bandung,"Transfer Bank"
+474,2024-03-16,Pulpen,Pakaian,2,5000,10000,Bandung,QRIS
+475,2024-03-20,Keyboard,ATK,4,250000,1000000,Bandung,QRIS
+476,2024-03-07,Headset,Elektronik,4,300000,1200000,Jakarta,"Transfer Bank"
+477,2024-02-19,Laptop,Pakaian,9,8000000,72000000,Bandung,Cash
+478,2024-06-18,Pulpen,ATK,9,5000,45000,Bandung,QRIS
+479,2024-05-22,Laptop,Pakaian,11,8000000,88000000,Makassar,"Kartu Kredit"
+480,2024-03-15,Pulpen,ATK,4,5000,20000,Jakarta,Cash
+481,2024-03-29,Buku,Elektronik,6,75000,450000,Bandung,QRIS
+482,2024-02-02,Lainnya,Elektronik,9,100000,900000,Bandung,QRIS
+483,2024-06-16,Mouse,Elektronik,7,100000,700000,Jakarta,QRIS
+484,2024-02-10,Laptop,ATK,14,8000000,112000000,Surabaya,"Transfer Bank"
+485,2024-05-26,Tas,Elektronik,4,200000,800000,Bandung,QRIS
+486,2024-04-21,Tas,Elektronik,4,200000,800000,Jakarta,Cash
+487,2024-02-13,Mouse,Aksesoris,2,100000,200000,Medan,QRIS
+488,2024-05-24,Lainnya,Pakaian,12,100000,1200000,Medan,"Kartu Kredit"
+489,2024-04-15,Pulpen,Elektronik,13,5000,65000,Makassar,Cash
+490,2024-05-21,Buku,ATK,1,75000,75000,Medan,"Transfer Bank"
+491,2024-02-14,Tas,Aksesoris,11,200000,2200000,Makassar,QRIS
+492,2024-03-06,Mouse,Elektronik,8,100000,800000,Surabaya,QRIS
+493,2024-04-27,Laptop,ATK,5,8000000,40000000,Bandung,"Transfer Bank"
+494,2024-03-11,Headset,ATK,8,300000,2400000,Medan,"Transfer Bank"
+495,2024-02-21,Lainnya,Aksesoris,3,100000,300000,Medan,QRIS
+496,2024-06-25,Lainnya,Pakaian,10,100000,1000000,Jakarta,Cash
+497,2024-02-22,Tas,Pakaian,8,200000,1600000,Makassar,QRIS
+498,2024-03-04,Headset,Elektronik,10,300000,3000000,Bandung,Cash
+499,2024-06-22,Tas,Elektronik,6,200000,1200000,Jakarta,Cash
+500,2024-04-13,Pulpen,Elektronik,13,5000,65000,Medan,QRIS
+501,2024-06-24,Pulpen,ATK,10,5000,50000,Medan,QRIS
+502,2024-04-03,Lainnya,ATK,5,100000,500000,Surabaya,QRIS
+503,2024-03-24,Buku,Elektronik,1,75000,75000,Jakarta,QRIS
+504,2024-01-10,Tas,Elektronik,1,200000,200000,Surabaya,QRIS
+505,2024-02-17,Headset,ATK,3,300000,900000,Jakarta,QRIS
+506,2024-02-27,Headset,Pakaian,1,300000,300000,Surabaya,QRIS
+507,2024-03-24,Mouse,Elektronik,11,100000,1100000,Surabaya,QRIS
+508,2024-04-30,Buku,ATK,1,75000,75000,Medan,"Transfer Bank"
+509,2024-01-22,Keyboard,Pakaian,1,250000,250000,Bandung,"Transfer Bank"
+510,2024-04-29,Laptop,Elektronik,6,8000000,48000000,Makassar,Cash
+511,2024-04-21,Tas,Pakaian,15,200000,3000000,Surabaya,QRIS
+512,2024-06-09,Buku,Aksesoris,8,75000,600000,Bandung,Cash
+513,2024-04-26,Headset,Aksesoris,2,300000,600000,Makassar,"Transfer Bank"
+514,2024-05-25,Buku,Elektronik,2,75000,150000,Medan,QRIS
+515,2024-03-28,Tas,Pakaian,1,200000,200000,Bandung,QRIS
+516,2024-01-07,Headset,Elektronik,13,300000,3900000,Medan,QRIS
+517,2024-05-24,Laptop,Aksesoris,8,8000000,64000000,Medan,Cash
+518,2024-05-19,Keyboard,ATK,3,250000,750000,Medan,QRIS
+519,2024-01-13,Keyboard,Pakaian,5,250000,1250000,Medan,"Transfer Bank"
+520,2024-06-06,Pulpen,Aksesoris,3,5000,15000,Surabaya,"Kartu Kredit"
+521,2024-01-28,Lainnya,Elektronik,10,100000,1000000,Medan,QRIS
+522,2024-05-07,Pulpen,Pakaian,9,5000,45000,Bandung,QRIS
+523,2024-03-31,Tas,Aksesoris,11,200000,2200000,Surabaya,QRIS
+524,2024-02-22,Keyboard,Elektronik,12,250000,3000000,Jakarta,QRIS
+525,2024-01-09,Keyboard,Aksesoris,5,250000,1250000,Jakarta,QRIS
+526,2024-05-08,Mouse,Elektronik,14,100000,1400000,Bandung,QRIS
+527,2024-04-30,Keyboard,Aksesoris,13,250000,3250000,Medan,Cash
+528,2024-03-30,Keyboard,Pakaian,2,250000,500000,Makassar,QRIS
+529,2024-05-11,Lainnya,Elektronik,11,100000,1100000,Makassar,Cash
+530,2024-03-13,Headset,Pakaian,6,300000,1800000,Bandung,QRIS
+531,2024-01-30,Buku,Elektronik,4,75000,300000,Makassar,"Kartu Kredit"
+532,2024-02-07,Pulpen,ATK,10,5000,50000,Medan,"Transfer Bank"
+533,2024-02-12,Buku,Aksesoris,5,75000,375000,Bandung,QRIS
+534,2024-05-15,Keyboard,Aksesoris,1,250000,250000,Bandung,"Transfer Bank"
+535,2024-05-07,Mouse,ATK,11,100000,1100000,Medan,QRIS
+536,2024-02-08,Headset,ATK,5,300000,1500000,Jakarta,"Kartu Kredit"
+537,2024-05-05,Lainnya,ATK,15,100000,1500000,Surabaya,QRIS
+538,2024-01-09,Mouse,Pakaian,13,100000,1300000,Jakarta,QRIS
+539,2024-05-03,Headset,ATK,3,300000,900000,Jakarta,QRIS
+540,2024-01-18,Mouse,Aksesoris,7,100000,700000,Makassar,QRIS
+541,2024-06-10,Keyboard,Pakaian,10,250000,2500000,Jakarta,Cash
+542,2024-04-13,Pulpen,Elektronik,8,5000,40000,Makassar,QRIS
+543,2024-04-21,Laptop,Aksesoris,7,8000000,56000000,Medan,"Kartu Kredit"
+544,2024-05-27,Tas,Aksesoris,11,200000,2200000,Medan,QRIS
+545,2024-01-07,Mouse,ATK,6,100000,600000,Makassar,"Transfer Bank"
+546,2024-02-27,Buku,ATK,13,75000,975000,Makassar,Cash
+547,2024-04-20,Pulpen,Aksesoris,13,5000,65000,Bandung,QRIS
+548,2024-02-01,Headset,Elektronik,11,300000,3300000,Bandung,QRIS
+549,2024-04-07,Headset,Aksesoris,13,300000,3900000,Medan,QRIS
+550,2024-04-27,Tas,Pakaian,10,200000,2000000,Jakarta,"Transfer Bank"
+551,2024-03-10,Keyboard,Elektronik,2,250000,500000,Medan,QRIS
+552,2024-05-26,Headset,ATK,14,300000,4200000,Makassar,Cash
+553,2024-02-16,Keyboard,ATK,14,250000,3500000,Jakarta,QRIS
+554,2024-04-29,Laptop,Pakaian,5,8000000,40000000,Surabaya,"Kartu Kredit"
+555,2024-02-11,Buku,Aksesoris,6,75000,450000,Surabaya,"Kartu Kredit"
+556,2024-04-07,Tas,Elektronik,1,200000,200000,Surabaya,QRIS
+557,2024-01-12,Mouse,ATK,3,100000,300000,Jakarta,Cash
+558,2024-01-18,Buku,Elektronik,4,75000,300000,Jakarta,Cash
+559,2024-05-30,Mouse,Pakaian,12,100000,1200000,Jakarta,"Kartu Kredit"
+560,2024-01-18,Laptop,Elektronik,15,8000000,120000000,Jakarta,QRIS
+561,2024-02-24,Pulpen,Elektronik,7,5000,35000,Makassar,QRIS
+562,2024-06-22,Mouse,Elektronik,1,100000,100000,Surabaya,Cash
+563,2024-06-19,Laptop,Pakaian,4,8000000,32000000,Medan,"Kartu Kredit"
+564,2024-06-04,Mouse,Pakaian,3,100000,300000,Bandung,QRIS
+565,2024-03-15,Laptop,Pakaian,15,8000000,120000000,Surabaya,QRIS
+566,2024-03-04,Buku,Pakaian,15,75000,1125000,Medan,"Kartu Kredit"
+567,2024-05-12,Buku,Pakaian,2,75000,150000,Makassar,"Transfer Bank"
+568,2024-03-26,Headset,Elektronik,2,300000,600000,Medan,QRIS
+569,2024-06-28,Buku,Pakaian,12,75000,900000,Bandung,"Kartu Kredit"
+570,2024-01-06,Pulpen,Pakaian,6,5000,30000,Bandung,QRIS
+571,2024-02-10,Lainnya,ATK,3,100000,300000,Surabaya,Cash
+572,2024-03-11,Pulpen,ATK,3,5000,15000,Medan,"Kartu Kredit"
+573,2024-03-24,Buku,ATK,2,75000,150000,Makassar,QRIS
+574,2024-05-12,Keyboard,ATK,10,250000,2500000,Makassar,QRIS
+575,2024-06-15,Buku,Pakaian,9,75000,675000,Surabaya,Cash
+576,2024-04-30,Laptop,Aksesoris,4,8000000,32000000,Medan,"Kartu Kredit"
+577,2024-03-30,Buku,Aksesoris,6,75000,450000,Surabaya,QRIS
+578,2024-03-12,Headset,Aksesoris,8,300000,2400000,Bandung,"Transfer Bank"
+579,2024-04-19,Laptop,Elektronik,2,8000000,16000000,Medan,QRIS
+580,2024-02-09,Buku,ATK,11,75000,825000,Jakarta,QRIS
+581,2024-06-07,Lainnya,ATK,8,100000,800000,Jakarta,Cash
+582,2024-03-13,Keyboard,ATK,13,250000,3250000,Medan,"Transfer Bank"
+583,2024-02-18,Headset,Aksesoris,15,300000,4500000,Surabaya,"Transfer Bank"
+584,2024-03-11,Keyboard,ATK,3,250000,750000,Medan,QRIS
+585,2024-04-12,Headset,Elektronik,2,300000,600000,Jakarta,QRIS
+586,2024-06-28,Buku,Pakaian,7,75000,525000,Jakarta,Cash
+587,2024-02-04,Buku,Pakaian,13,75000,975000,Surabaya,Cash
+588,2024-04-18,Tas,ATK,4,200000,800000,Jakarta,"Transfer Bank"
+589,2024-04-22,Tas,Pakaian,6,200000,1200000,Medan,"Transfer Bank"
+590,2024-05-20,Mouse,ATK,14,100000,1400000,Jakarta,"Transfer Bank"
+591,2024-02-09,Pulpen,ATK,14,5000,70000,Jakarta,QRIS
+592,2024-06-10,Keyboard,Aksesoris,11,250000,2750000,Bandung,QRIS
+593,2024-04-11,Buku,Aksesoris,15,75000,1125000,Jakarta,QRIS
+594,2024-05-05,Pulpen,Pakaian,5,5000,25000,Bandung,QRIS
+595,2024-05-02,Laptop,ATK,8,8000000,64000000,Surabaya,QRIS
+596,2024-04-17,Tas,Aksesoris,4,200000,800000,Jakarta,QRIS
+597,2024-02-15,Lainnya,Aksesoris,8,100000,800000,Makassar,Cash
+598,2024-01-22,Pulpen,Elektronik,11,5000,55000,Medan,Cash
+599,2024-04-08,Tas,Pakaian,15,200000,3000000,Makassar,QRIS
+600,2024-03-14,Pulpen,Elektronik,6,5000,30000,Makassar,Cash
+601,2024-02-18,Headset,Pakaian,1,300000,300000,Makassar,QRIS
+602,2024-01-08,Laptop,Aksesoris,12,8000000,96000000,Medan,Cash
+603,2024-01-29,Pulpen,Aksesoris,3,5000,15000,Bandung,QRIS
+604,2024-01-11,Buku,ATK,6,75000,450000,Medan,"Transfer Bank"
+605,2024-02-21,Mouse,Elektronik,6,100000,600000,Surabaya,"Transfer Bank"
+606,2024-02-10,Laptop,Aksesoris,7,8000000,56000000,Medan,QRIS
+607,2024-02-05,Tas,Elektronik,8,200000,1600000,Surabaya,"Transfer Bank"
+608,2024-06-29,Headset,Elektronik,5,300000,1500000,Makassar,"Kartu Kredit"
+609,2024-03-16,Pulpen,Elektronik,5,5000,25000,Makassar,QRIS
+610,2024-06-16,Keyboard,Aksesoris,12,250000,3000000,Medan,QRIS
+611,2024-03-23,Mouse,Pakaian,10,100000,1000000,Jakarta,QRIS
+612,2024-03-24,Headset,Pakaian,3,300000,900000,Surabaya,QRIS
+613,2024-06-07,Mouse,ATK,1,100000,100000,Surabaya,"Transfer Bank"
+614,2024-02-28,Laptop,Elektronik,4,8000000,32000000,Jakarta,QRIS
+615,2024-04-21,Keyboard,Aksesoris,12,250000,3000000,Medan,QRIS
+616,2024-05-26,Keyboard,ATK,9,250000,2250000,Bandung,QRIS
+617,2024-01-22,Pulpen,ATK,4,5000,20000,Bandung,QRIS
+618,2024-03-12,Mouse,Pakaian,1,100000,100000,Surabaya,QRIS
+619,2024-06-12,Pulpen,Pakaian,13,5000,65000,Bandung,QRIS
+620,2024-04-29,Headset,Aksesoris,8,300000,2400000,Makassar,QRIS
+621,2024-05-30,Headset,Pakaian,13,300000,3900000,Jakarta,QRIS
+622,2024-04-27,Keyboard,Elektronik,1,250000,250000,Bandung,"Transfer Bank"
+623,2024-04-05,Tas,Pakaian,10,200000,2000000,Makassar,QRIS
+624,2024-06-20,Laptop,ATK,14,8000000,112000000,Bandung,QRIS
+625,2024-05-06,Lainnya,Elektronik,15,100000,1500000,Jakarta,Cash
+626,2024-01-25,Tas,Elektronik,11,200000,2200000,Jakarta,Cash
+627,2024-05-09,Laptop,ATK,2,8000000,16000000,Surabaya,"Transfer Bank"
+628,2024-05-12,Laptop,Pakaian,13,8000000,104000000,Makassar,QRIS
+629,2024-02-28,Lainnya,Elektronik,7,100000,700000,Makassar,"Transfer Bank"
+630,2024-01-31,Laptop,ATK,11,8000000,88000000,Jakarta,Cash
+631,2024-05-27,Keyboard,Aksesoris,11,250000,2750000,Bandung,QRIS
+632,2024-04-01,Lainnya,Aksesoris,2,100000,200000,Medan,"Kartu Kredit"
+633,2024-03-21,Keyboard,ATK,14,250000,3500000,Jakarta,QRIS
+634,2024-05-17,Tas,ATK,13,200000,2600000,Makassar,QRIS
+635,2024-03-17,Buku,Elektronik,3,75000,225000,Makassar,QRIS
+636,2024-05-17,Pulpen,Aksesoris,5,5000,25000,Jakarta,Cash
+637,2024-06-21,Tas,Elektronik,7,200000,1400000,Medan,QRIS
+638,2024-02-19,Buku,ATK,14,75000,1050000,Medan,QRIS
+639,2024-05-22,Headset,ATK,10,300000,3000000,Medan,QRIS
+640,2024-03-13,Tas,Pakaian,7,200000,1400000,Medan,QRIS
+641,2024-05-04,Pulpen,ATK,13,5000,65000,Makassar,QRIS
+642,2024-06-28,Keyboard,ATK,1,250000,250000,Makassar,"Transfer Bank"
+643,2024-02-14,Pulpen,ATK,5,5000,25000,Makassar,"Transfer Bank"
+644,2024-06-04,Pulpen,Pakaian,5,5000,25000,Makassar,Cash
+645,2024-04-10,Headset,Aksesoris,4,300000,1200000,Makassar,"Transfer Bank"
+646,2024-03-11,Lainnya,Pakaian,4,100000,400000,Surabaya,Cash
+647,2024-04-17,Tas,Elektronik,11,200000,2200000,Medan,QRIS
+648,2024-03-30,Buku,Elektronik,1,75000,75000,Jakarta,QRIS
+649,2024-04-21,Tas,ATK,6,200000,1200000,Makassar,QRIS
+650,2024-02-29,Keyboard,ATK,8,250000,2000000,Surabaya,QRIS
+651,2024-05-14,Laptop,Pakaian,8,8000000,64000000,Makassar,"Transfer Bank"
+652,2024-03-22,Pulpen,Elektronik,5,5000,25000,Surabaya,QRIS
+653,2024-03-31,Mouse,Elektronik,3,100000,300000,Surabaya,QRIS
+654,2024-05-06,Headset,Elektronik,7,300000,2100000,Makassar,QRIS
+655,2024-05-29,Laptop,Pakaian,4,8000000,32000000,Surabaya,QRIS
+656,2024-01-14,Tas,ATK,9,200000,1800000,Medan,QRIS
+657,2024-06-08,Mouse,Elektronik,7,100000,700000,Medan,"Transfer Bank"
+658,2024-03-17,Headset,Elektronik,7,300000,2100000,Medan,Cash
+659,2024-06-06,Mouse,ATK,11,100000,1100000,Makassar,QRIS
+660,2024-01-23,Pulpen,Pakaian,15,5000,75000,Jakarta,QRIS
+661,2024-01-13,Tas,Aksesoris,2,200000,400000,Surabaya,QRIS
+662,2024-05-03,Pulpen,Elektronik,6,5000,30000,Medan,QRIS
+663,2024-03-07,Keyboard,Pakaian,3,250000,750000,Surabaya,QRIS
+664,2024-01-21,Keyboard,Pakaian,9,250000,2250000,Makassar,QRIS
+665,2024-01-18,Mouse,Aksesoris,8,100000,800000,Makassar,QRIS
+666,2024-06-18,Lainnya,ATK,11,100000,1100000,Makassar,QRIS
+667,2024-01-03,Pulpen,Aksesoris,13,5000,65000,Jakarta,"Kartu Kredit"
+668,2024-02-22,Tas,Elektronik,11,200000,2200000,Medan,QRIS
+669,2024-05-14,Keyboard,Aksesoris,10,250000,2500000,Medan,QRIS
+670,2024-02-11,Pulpen,Elektronik,7,5000,35000,Makassar,QRIS
+671,2024-04-12,Tas,ATK,12,200000,2400000,Makassar,QRIS
+672,2024-06-16,Keyboard,Pakaian,9,250000,2250000,Surabaya,Cash
+673,2024-03-13,Headset,Pakaian,4,300000,1200000,Makassar,QRIS
+674,2024-06-17,Keyboard,Elektronik,8,250000,2000000,Jakarta,QRIS
+675,2024-03-28,Keyboard,Elektronik,4,250000,1000000,Surabaya,Cash
+676,2024-01-05,Headset,Pakaian,11,300000,3300000,Jakarta,QRIS
+677,2024-06-25,Lainnya,Pakaian,6,100000,600000,Medan,Cash
+678,2024-03-20,Laptop,ATK,6,8000000,48000000,Medan,Cash
+679,2024-06-15,Tas,Aksesoris,1,200000,200000,Bandung,Cash
+680,2024-03-07,Lainnya,Elektronik,5,100000,500000,Bandung,QRIS
+681,2024-05-03,Pulpen,Aksesoris,9,5000,45000,Medan,QRIS
+682,2024-05-19,Mouse,Aksesoris,8,100000,800000,Surabaya,QRIS
+683,2024-01-05,Buku,ATK,3,75000,225000,Jakarta,QRIS
+684,2024-05-29,Pulpen,ATK,14,5000,70000,Medan,QRIS
+685,2024-03-03,Laptop,Aksesoris,8,8000000,64000000,Bandung,"Transfer Bank"
+686,2024-01-13,Headset,Pakaian,2,300000,600000,Bandung,"Transfer Bank"
+687,2024-05-08,Laptop,Elektronik,14,8000000,112000000,Surabaya,QRIS
+688,2024-04-02,Mouse,ATK,4,100000,400000,Medan,QRIS
+689,2024-02-06,Mouse,Elektronik,14,100000,1400000,Jakarta,QRIS
+690,2024-04-03,Laptop,Pakaian,6,8000000,48000000,Jakarta,Cash
+691,2024-04-28,Lainnya,Pakaian,8,100000,800000,Jakarta,QRIS
+692,2024-03-20,Laptop,Pakaian,5,8000000,40000000,Makassar,"Transfer Bank"
+693,2024-01-21,Pulpen,Elektronik,1,5000,5000,Surabaya,"Transfer Bank"
+694,2024-04-09,Lainnya,ATK,2,100000,200000,Makassar,QRIS
+695,2024-01-16,Mouse,ATK,15,100000,1500000,Makassar,"Kartu Kredit"
+696,2024-05-30,Laptop,Elektronik,7,8000000,56000000,Makassar,QRIS
+697,2024-01-29,Tas,ATK,8,200000,1600000,Surabaya,"Kartu Kredit"
+698,2024-06-01,Buku,Elektronik,9,75000,675000,Jakarta,QRIS
+699,2024-04-19,Lainnya,ATK,5,100000,500000,Bandung,"Kartu Kredit"
+700,2024-02-17,Pulpen,ATK,5,5000,25000,Bandung,QRIS
+701,2024-02-14,Laptop,Aksesoris,5,8000000,40000000,Medan,"Transfer Bank"
+702,2024-03-24,Headset,Pakaian,13,300000,3900000,Makassar,QRIS
+703,2024-01-13,Laptop,Elektronik,6,8000000,48000000,Makassar,"Transfer Bank"
+704,2024-05-08,Tas,ATK,10,200000,2000000,Bandung,"Transfer Bank"
+705,2024-06-10,Laptop,Elektronik,12,8000000,96000000,Medan,QRIS
+706,2024-01-31,Buku,Elektronik,11,75000,825000,Jakarta,QRIS
+707,2024-05-23,Pulpen,Aksesoris,4,5000,20000,Makassar,"Transfer Bank"
+708,2024-02-20,Mouse,Pakaian,13,100000,1300000,Surabaya,"Transfer Bank"
+709,2024-02-07,Tas,Pakaian,1,200000,200000,Medan,"Transfer Bank"
+710,2024-03-26,Headset,Aksesoris,15,300000,4500000,Bandung,Cash
+711,2024-05-11,Laptop,Pakaian,8,8000000,64000000,Surabaya,Cash
+712,2024-06-04,Lainnya,Aksesoris,7,100000,700000,Makassar,Cash
+713,2024-03-17,Tas,ATK,3,200000,600000,Surabaya,"Transfer Bank"
+714,2024-04-10,Pulpen,Pakaian,13,5000,65000,Surabaya,QRIS
+715,2024-01-25,Headset,Aksesoris,13,300000,3900000,Makassar,Cash
+716,2024-03-21,Mouse,Aksesoris,1,100000,100000,Bandung,QRIS
+717,2024-04-08,Mouse,Aksesoris,15,100000,1500000,Bandung,QRIS
+718,2024-01-15,Headset,Pakaian,9,300000,2700000,Surabaya,QRIS
+719,2024-04-10,Pulpen,ATK,11,5000,55000,Surabaya,Cash
+720,2024-03-19,Laptop,Elektronik,6,8000000,48000000,Bandung,"Transfer Bank"
+721,2024-05-13,Headset,Elektronik,11,300000,3300000,Makassar,QRIS
+722,2024-05-27,Buku,Pakaian,12,75000,900000,Makassar,QRIS
+723,2024-02-11,Tas,ATK,14,200000,2800000,Surabaya,"Transfer Bank"
+724,2024-02-02,Lainnya,Pakaian,9,100000,900000,Makassar,Cash
+725,2024-06-28,Tas,Elektronik,4,200000,800000,Surabaya,QRIS
+726,2024-02-22,Tas,Aksesoris,2,200000,400000,Medan,QRIS
+727,2024-04-20,Laptop,Elektronik,13,8000000,104000000,Bandung,"Kartu Kredit"
+728,2024-04-05,Lainnya,ATK,7,100000,700000,Jakarta,QRIS
+729,2024-01-24,Pulpen,ATK,13,5000,65000,Makassar,QRIS
+730,2024-05-21,Pulpen,Elektronik,2,5000,10000,Makassar,QRIS
+731,2024-05-11,Tas,ATK,7,200000,1400000,Makassar,QRIS
+732,2024-02-27,Pulpen,ATK,14,5000,70000,Jakarta,"Kartu Kredit"
+733,2024-01-06,Pulpen,ATK,6,5000,30000,Bandung,QRIS
+734,2024-01-01,Keyboard,Pakaian,1,250000,250000,Bandung,"Transfer Bank"
+735,2024-02-14,Pulpen,ATK,14,5000,70000,Makassar,QRIS
+736,2024-06-26,Buku,ATK,1,75000,75000,Bandung,QRIS
+737,2024-03-22,Buku,Pakaian,15,75000,1125000,Makassar,QRIS
+738,2024-06-29,Laptop,Pakaian,7,8000000,56000000,Surabaya,QRIS
+739,2024-03-02,Laptop,ATK,13,8000000,104000000,Medan,"Transfer Bank"
+740,2024-05-18,Mouse,ATK,11,100000,1100000,Jakarta,QRIS
+741,2024-06-03,Lainnya,Elektronik,4,100000,400000,Makassar,QRIS
+742,2024-02-12,Pulpen,Aksesoris,6,5000,30000,Bandung,Cash
+743,2024-06-07,Pulpen,Aksesoris,11,5000,55000,Jakarta,Cash
+744,2024-05-14,Laptop,ATK,13,8000000,104000000,Makassar,QRIS
+745,2024-03-11,Buku,Aksesoris,2,75000,150000,Surabaya,QRIS
+746,2024-01-02,Laptop,ATK,13,8000000,104000000,Medan,Cash
+747,2024-01-22,Laptop,Elektronik,2,8000000,16000000,Medan,Cash
+748,2024-05-25,Headset,Elektronik,9,300000,2700000,Medan,QRIS
+749,2024-05-07,Mouse,Elektronik,4,100000,400000,Surabaya,"Kartu Kredit"
+750,2024-06-09,Headset,Elektronik,11,300000,3300000,Makassar,QRIS
+751,2024-02-24,Buku,Pakaian,11,75000,825000,Medan,Cash
+752,2024-05-09,Keyboard,Aksesoris,2,250000,500000,Jakarta,QRIS
+753,2024-05-02,Tas,Pakaian,13,200000,2600000,Makassar,Cash
+754,2024-02-02,Mouse,Aksesoris,6,100000,600000,Medan,"Kartu Kredit"
+755,2024-02-23,Tas,ATK,8,200000,1600000,Jakarta,"Kartu Kredit"
+756,2024-04-18,Keyboard,Pakaian,5,250000,1250000,Jakarta,"Kartu Kredit"
+757,2024-05-24,Pulpen,Aksesoris,7,5000,35000,Medan,"Transfer Bank"
+758,2024-05-23,Buku,ATK,5,75000,375000,Bandung,Cash
+759,2024-04-04,Headset,Pakaian,5,300000,1500000,Surabaya,Cash
+760,2024-05-10,Headset,Aksesoris,14,300000,4200000,Makassar,QRIS
+761,2024-05-17,Buku,Pakaian,2,75000,150000,Medan,"Transfer Bank"
+762,2024-05-25,Mouse,Aksesoris,11,100000,1100000,Medan,"Transfer Bank"
+763,2024-05-23,Lainnya,Elektronik,5,100000,500000,Bandung,"Transfer Bank"
+764,2024-04-03,Laptop,ATK,5,8000000,40000000,Jakarta,"Transfer Bank"
+765,2024-06-25,Headset,ATK,4,300000,1200000,Makassar,"Transfer Bank"
+766,2024-03-24,Lainnya,ATK,1,100000,100000,Medan,"Kartu Kredit"
+767,2024-03-11,Mouse,ATK,3,100000,300000,Medan,QRIS
+768,2024-05-29,Headset,Elektronik,15,300000,4500000,Medan,QRIS
+769,2024-03-28,Keyboard,Pakaian,7,250000,1750000,Jakarta,Cash
+770,2024-04-25,Mouse,Pakaian,14,100000,1400000,Surabaya,QRIS
+771,2024-01-16,Headset,Pakaian,12,300000,3600000,Makassar,QRIS
+772,2024-01-29,Tas,Elektronik,4,200000,800000,Jakarta,"Transfer Bank"
+773,2024-06-29,Tas,Pakaian,12,200000,2400000,Bandung,QRIS
+774,2024-02-27,Lainnya,Elektronik,6,100000,600000,Surabaya,"Kartu Kredit"
+775,2024-02-13,Mouse,Elektronik,7,100000,700000,Surabaya,QRIS
+776,2024-02-14,Laptop,Aksesoris,1,8000000,8000000,Medan,QRIS
+777,2024-06-05,Headset,ATK,13,300000,3900000,Medan,QRIS
+778,2024-04-21,Laptop,ATK,4,8000000,32000000,Surabaya,QRIS
+779,2024-06-07,Mouse,ATK,7,100000,700000,Jakarta,QRIS
+780,2024-02-11,Buku,ATK,1,75000,75000,Medan,Cash
+781,2024-03-04,Pulpen,Elektronik,14,5000,70000,Makassar,"Kartu Kredit"
+782,2024-02-24,Buku,Elektronik,1,75000,75000,Makassar,"Kartu Kredit"
+783,2024-05-13,Laptop,ATK,11,8000000,88000000,Medan,"Transfer Bank"
+784,2024-02-01,Headset,ATK,8,300000,2400000,Medan,QRIS
+785,2024-05-21,Mouse,Elektronik,2,100000,200000,Makassar,Cash
+786,2024-05-23,Buku,Aksesoris,4,75000,300000,Surabaya,QRIS
+787,2024-06-28,Tas,Elektronik,1,200000,200000,Makassar,QRIS
+788,2024-06-11,Keyboard,Aksesoris,12,250000,3000000,Surabaya,QRIS
+789,2024-01-02,Mouse,Aksesoris,9,100000,900000,Bandung,"Transfer Bank"
+790,2024-05-22,Keyboard,Elektronik,7,250000,1750000,Makassar,"Kartu Kredit"
+791,2024-04-09,Mouse,Pakaian,14,100000,1400000,Jakarta,QRIS
+792,2024-01-11,Headset,Pakaian,15,300000,4500000,Medan,QRIS
+793,2024-01-10,Mouse,Aksesoris,6,100000,600000,Medan,QRIS
+794,2024-06-22,Pulpen,Aksesoris,11,5000,55000,Bandung,QRIS
+795,2024-03-03,Pulpen,Aksesoris,12,5000,60000,Makassar,QRIS
+796,2024-04-17,Mouse,Elektronik,1,100000,100000,Medan,"Transfer Bank"
+797,2024-01-07,Keyboard,ATK,11,250000,2750000,Makassar,"Transfer Bank"
+798,2024-01-19,Buku,ATK,7,75000,525000,Jakarta,Cash
+799,2024-01-09,Lainnya,Pakaian,6,100000,600000,Medan,Cash
+800,2024-02-21,Laptop,Pakaian,9,8000000,72000000,Medan,QRIS
+801,2024-01-21,Keyboard,ATK,4,250000,1000000,Makassar,QRIS
+802,2024-01-06,Keyboard,Pakaian,15,250000,3750000,Medan,"Kartu Kredit"
+803,2024-04-26,Keyboard,Elektronik,13,250000,3250000,Surabaya,"Transfer Bank"
+804,2024-02-11,Pulpen,Aksesoris,1,5000,5000,Makassar,QRIS
+805,2024-02-10,Tas,Pakaian,4,200000,800000,Medan,QRIS
+806,2024-02-26,Laptop,Aksesoris,11,8000000,88000000,Makassar,QRIS
+807,2024-02-21,Keyboard,Pakaian,5,250000,1250000,Medan,"Transfer Bank"
+808,2024-05-30,Pulpen,Aksesoris,14,5000,70000,Jakarta,QRIS
+809,2024-04-30,Mouse,Elektronik,5,100000,500000,Makassar,QRIS
+810,2024-04-11,Lainnya,Pakaian,10,100000,1000000,Jakarta,"Transfer Bank"
+811,2024-03-26,Keyboard,ATK,10,250000,2500000,Makassar,Cash
+812,2024-02-21,Tas,Elektronik,8,200000,1600000,Medan,QRIS
+813,2024-03-26,Laptop,Pakaian,14,8000000,112000000,Surabaya,Cash
+814,2024-01-25,Buku,Pakaian,7,75000,525000,Jakarta,QRIS
+815,2024-04-20,Tas,Aksesoris,12,200000,2400000,Bandung,Cash
+816,2024-05-17,Tas,ATK,6,200000,1200000,Jakarta,Cash
+817,2024-06-14,Mouse,Pakaian,14,100000,1400000,Surabaya,"Transfer Bank"
+818,2024-06-20,Mouse,Aksesoris,6,100000,600000,Jakarta,QRIS
+819,2024-01-02,Tas,Pakaian,15,200000,3000000,Bandung,QRIS
+820,2024-01-06,Buku,Pakaian,3,75000,225000,Medan,QRIS
+821,2024-02-24,Pulpen,Aksesoris,1,5000,5000,Jakarta,"Transfer Bank"
+822,2024-02-23,Laptop,ATK,14,8000000,112000000,Jakarta,QRIS
+823,2024-06-13,Headset,ATK,4,300000,1200000,Medan,"Transfer Bank"
+824,2024-04-19,Keyboard,Aksesoris,7,250000,1750000,Medan,"Kartu Kredit"
+825,2024-04-18,Mouse,ATK,12,100000,1200000,Bandung,"Kartu Kredit"
+826,2024-02-07,Keyboard,Pakaian,13,250000,3250000,Jakarta,QRIS
+827,2024-01-14,Buku,Aksesoris,14,75000,1050000,Makassar,QRIS
+828,2024-06-03,Tas,Pakaian,9,200000,1800000,Medan,"Transfer Bank"
+829,2024-01-07,Lainnya,ATK,8,100000,800000,Bandung,"Transfer Bank"
+830,2024-06-23,Lainnya,Elektronik,6,100000,600000,Medan,QRIS
+831,2024-05-04,Buku,Aksesoris,11,75000,825000,Surabaya,"Kartu Kredit"
+832,2024-02-07,Pulpen,Pakaian,3,5000,15000,Medan,"Transfer Bank"
+833,2024-01-16,Headset,Aksesoris,7,300000,2100000,Surabaya,Cash
+834,2024-02-20,Tas,Elektronik,12,200000,2400000,Medan,"Kartu Kredit"
+835,2024-06-19,Pulpen,Aksesoris,9,5000,45000,Makassar,QRIS
+836,2024-04-29,Mouse,Aksesoris,15,100000,1500000,Bandung,QRIS
+837,2024-04-28,Laptop,Elektronik,3,8000000,24000000,Jakarta,Cash
+838,2024-02-25,Keyboard,Elektronik,7,250000,1750000,Medan,QRIS
+839,2024-06-22,Buku,Aksesoris,7,75000,525000,Surabaya,Cash
+840,2024-04-06,Buku,Aksesoris,14,75000,1050000,Makassar,QRIS
+841,2024-04-16,Tas,Elektronik,11,200000,2200000,Makassar,QRIS
+842,2024-05-09,Keyboard,ATK,4,250000,1000000,Medan,"Transfer Bank"
+843,2024-01-30,Tas,Elektronik,1,200000,200000,Surabaya,QRIS
+844,2024-03-16,Headset,ATK,5,300000,1500000,Makassar,QRIS
+845,2024-06-08,Buku,Elektronik,14,75000,1050000,Jakarta,"Kartu Kredit"
+846,2024-06-25,Mouse,Aksesoris,4,100000,400000,Bandung,QRIS
+847,2024-05-17,Mouse,Pakaian,11,100000,1100000,Bandung,QRIS
+848,2024-06-14,Keyboard,Pakaian,7,250000,1750000,Medan,QRIS
+849,2024-01-30,Pulpen,Aksesoris,12,5000,60000,Medan,"Transfer Bank"
+850,2024-02-29,Headset,ATK,3,300000,900000,Jakarta,"Transfer Bank"
+851,2024-03-02,Tas,Elektronik,12,200000,2400000,Jakarta,"Kartu Kredit"
+852,2024-05-08,Keyboard,Pakaian,13,250000,3250000,Surabaya,QRIS
+853,2024-05-13,Lainnya,Pakaian,4,100000,400000,Medan,"Transfer Bank"
+854,2024-03-01,Lainnya,Aksesoris,10,100000,1000000,Surabaya,"Transfer Bank"
+855,2024-06-09,Mouse,Pakaian,13,100000,1300000,Medan,"Transfer Bank"
+856,2024-06-26,Laptop,ATK,15,8000000,120000000,Surabaya,"Transfer Bank"
+857,2024-02-07,Laptop,ATK,7,8000000,56000000,Surabaya,QRIS
+858,2024-05-18,Lainnya,Elektronik,15,100000,1500000,Jakarta,"Transfer Bank"
+859,2024-05-13,Mouse,ATK,12,100000,1200000,Makassar,Cash
+860,2024-05-20,Keyboard,ATK,6,250000,1500000,Jakarta,QRIS
+861,2024-06-04,Buku,Aksesoris,7,75000,525000,Bandung,"Transfer Bank"
+862,2024-02-26,Keyboard,Pakaian,3,250000,750000,Bandung,Cash
+863,2024-02-05,Headset,Elektronik,7,300000,2100000,Medan,QRIS
+864,2024-05-16,Headset,Elektronik,12,300000,3600000,Jakarta,"Kartu Kredit"
+865,2024-04-19,Lainnya,ATK,2,100000,200000,Medan,Cash
+866,2024-03-20,Tas,Aksesoris,2,200000,400000,Bandung,QRIS
+867,2024-01-23,Pulpen,Aksesoris,5,5000,25000,Jakarta,"Transfer Bank"
+868,2024-04-01,Headset,Elektronik,13,300000,3900000,Makassar,QRIS
+869,2024-05-18,Tas,ATK,1,200000,200000,Makassar,QRIS
+870,2024-03-24,Pulpen,ATK,10,5000,50000,Surabaya,QRIS
+871,2024-01-15,Keyboard,ATK,10,250000,2500000,Jakarta,QRIS
+872,2024-06-19,Keyboard,Aksesoris,6,250000,1500000,Makassar,QRIS
+873,2024-02-07,Lainnya,ATK,2,100000,200000,Makassar,Cash
+874,2024-06-04,Buku,Pakaian,1,75000,75000,Surabaya,QRIS
+875,2024-03-06,Buku,Aksesoris,7,75000,525000,Medan,QRIS
+876,2024-04-12,Laptop,ATK,11,8000000,88000000,Jakarta,QRIS
+877,2024-01-04,Headset,Aksesoris,8,300000,2400000,Medan,QRIS
+878,2024-05-09,Tas,ATK,2,200000,400000,Surabaya,Cash
+879,2024-03-30,Buku,Aksesoris,6,75000,450000,Jakarta,QRIS
+880,2024-05-16,Buku,Pakaian,15,75000,1125000,Makassar,QRIS
+881,2024-06-12,Headset,Pakaian,3,300000,900000,Makassar,"Transfer Bank"
+882,2024-03-20,Pulpen,Pakaian,7,5000,35000,Surabaya,QRIS
+883,2024-01-10,Mouse,Pakaian,9,100000,900000,Surabaya,Cash
+884,2024-01-12,Headset,ATK,8,300000,2400000,Medan,QRIS
+885,2024-06-11,Laptop,Aksesoris,14,8000000,112000000,Makassar,QRIS
+886,2024-06-26,Buku,ATK,11,75000,825000,Jakarta,QRIS
+887,2024-03-24,Laptop,Pakaian,15,8000000,120000000,Surabaya,QRIS
+888,2024-06-23,Lainnya,Aksesoris,1,100000,100000,Surabaya,QRIS
+889,2024-03-07,Headset,Aksesoris,13,300000,3900000,Medan,QRIS
+890,2024-06-02,Lainnya,Aksesoris,9,100000,900000,Makassar,"Transfer Bank"
+891,2024-04-24,Lainnya,Elektronik,4,100000,400000,Surabaya,Cash
+892,2024-06-11,Tas,Elektronik,15,200000,3000000,Jakarta,"Kartu Kredit"
+893,2024-06-08,Pulpen,Elektronik,6,5000,30000,Surabaya,QRIS
+894,2024-03-04,Laptop,ATK,2,8000000,16000000,Jakarta,QRIS
+895,2024-03-09,Headset,Pakaian,4,300000,1200000,Makassar,"Transfer Bank"
+896,2024-06-02,Mouse,Elektronik,7,100000,700000,Makassar,QRIS
+897,2024-04-08,Pulpen,Pakaian,5,5000,25000,Makassar,QRIS
+898,2024-04-08,Tas,Aksesoris,1,200000,200000,Medan,QRIS
+899,2024-01-16,Lainnya,Aksesoris,7,100000,700000,Surabaya,QRIS
+900,2024-01-19,Keyboard,ATK,8,250000,2000000,Makassar,QRIS
+901,2024-06-28,Keyboard,Elektronik,15,250000,3750000,Surabaya,QRIS
+902,2024-03-11,Tas,Pakaian,2,200000,400000,Jakarta,QRIS
+903,2024-03-27,Lainnya,ATK,5,100000,500000,Medan,QRIS
+904,2024-01-14,Pulpen,Aksesoris,5,5000,25000,Medan,QRIS
+905,2024-03-17,Keyboard,ATK,13,250000,3250000,Medan,QRIS
+906,2024-04-27,Keyboard,Aksesoris,12,250000,3000000,Medan,QRIS
+907,2024-03-18,Laptop,Pakaian,1,8000000,8000000,Medan,QRIS
+908,2024-06-01,Tas,Pakaian,15,200000,3000000,Bandung,"Transfer Bank"
+909,2024-05-29,Tas,Aksesoris,4,200000,800000,Jakarta,QRIS
+910,2024-06-09,Mouse,Aksesoris,8,100000,800000,Bandung,Cash
+911,2024-05-15,Tas,Elektronik,14,200000,2800000,Jakarta,"Transfer Bank"
+912,2024-02-01,Headset,Pakaian,6,300000,1800000,Jakarta,"Kartu Kredit"
+913,2024-05-28,Mouse,Elektronik,9,100000,900000,Makassar,QRIS
+914,2024-06-07,Tas,Elektronik,15,200000,3000000,Medan,QRIS
+915,2024-04-17,Tas,Pakaian,4,200000,800000,Makassar,QRIS
+916,2024-01-30,Lainnya,Aksesoris,15,100000,1500000,Makassar,Cash
+917,2024-05-29,Lainnya,Elektronik,11,100000,1100000,Surabaya,Cash
+918,2024-02-28,Laptop,ATK,3,8000000,24000000,Makassar,"Kartu Kredit"
+919,2024-02-03,Keyboard,ATK,9,250000,2250000,Surabaya,QRIS
+920,2024-05-11,Tas,Aksesoris,12,200000,2400000,Surabaya,Cash
+921,2024-05-30,Buku,Elektronik,9,75000,675000,Surabaya,"Kartu Kredit"
+922,2024-04-17,Pulpen,Aksesoris,6,5000,30000,Bandung,"Transfer Bank"
+923,2024-03-29,Lainnya,ATK,12,100000,1200000,Bandung,"Transfer Bank"
+924,2024-05-07,Mouse,Aksesoris,8,100000,800000,Jakarta,QRIS
+925,2024-02-02,Buku,Elektronik,9,75000,675000,Bandung,"Kartu Kredit"
+926,2024-05-23,Buku,ATK,1,75000,75000,Makassar,Cash
+927,2024-05-24,Pulpen,Pakaian,2,5000,10000,Surabaya,"Transfer Bank"
+928,2024-06-28,Buku,Elektronik,11,75000,825000,Jakarta,"Transfer Bank"
+929,2024-03-31,Mouse,Pakaian,2,100000,200000,Medan,"Transfer Bank"
+930,2024-04-08,Tas,Elektronik,5,200000,1000000,Medan,QRIS
+931,2024-01-27,Lainnya,Elektronik,15,100000,1500000,Jakarta,QRIS
+932,2024-02-21,Keyboard,ATK,5,250000,1250000,Jakarta,"Kartu Kredit"
+933,2024-03-11,Lainnya,ATK,10,100000,1000000,Makassar,"Transfer Bank"
+934,2024-06-18,Pulpen,Aksesoris,2,5000,10000,Makassar,"Transfer Bank"
+935,2024-06-15,Keyboard,Aksesoris,2,250000,500000,Surabaya,QRIS
+936,2024-01-21,Mouse,Aksesoris,11,100000,1100000,Bandung,Cash
+937,2024-02-14,Lainnya,Pakaian,15,100000,1500000,Bandung,"Kartu Kredit"
+938,2024-04-06,Tas,Pakaian,12,200000,2400000,Medan,QRIS
+939,2024-02-24,Mouse,Elektronik,1,100000,100000,Jakarta,"Transfer Bank"
+940,2024-05-07,Buku,Pakaian,4,75000,300000,Jakarta,QRIS
+941,2024-02-25,Lainnya,Aksesoris,2,100000,200000,Jakarta,QRIS
+942,2024-05-14,Headset,Aksesoris,4,300000,1200000,Surabaya,QRIS
+943,2024-05-10,Mouse,ATK,3,100000,300000,Jakarta,"Transfer Bank"
+944,2024-03-23,Tas,Pakaian,14,200000,2800000,Bandung,"Transfer Bank"
+945,2024-01-02,Mouse,Aksesoris,14,100000,1400000,Makassar,QRIS
+946,2024-04-06,Laptop,Elektronik,1,8000000,8000000,Medan,"Transfer Bank"
+947,2024-05-10,Laptop,Pakaian,14,8000000,112000000,Medan,QRIS
+948,2024-05-03,Tas,Pakaian,1,200000,200000,Surabaya,Cash
+949,2024-04-20,Pulpen,Aksesoris,15,5000,75000,Surabaya,"Transfer Bank"
+950,2024-01-12,Tas,Elektronik,13,200000,2600000,Bandung,Cash
+951,2024-06-03,Buku,ATK,4,75000,300000,Makassar,Cash
+952,2024-05-06,Headset,ATK,15,300000,4500000,Medan,"Kartu Kredit"
+953,2024-04-26,Laptop,ATK,2,8000000,16000000,Jakarta,"Kartu Kredit"
+954,2024-02-22,Lainnya,Aksesoris,10,100000,1000000,Bandung,QRIS
+955,2024-05-31,Mouse,Pakaian,10,100000,1000000,Makassar,"Transfer Bank"
+956,2024-05-02,Pulpen,Pakaian,3,5000,15000,Bandung,"Kartu Kredit"
+957,2024-05-29,Buku,ATK,5,75000,375000,Makassar,QRIS
+958,2024-01-15,Tas,Elektronik,2,200000,400000,Makassar,QRIS
+959,2024-06-05,Keyboard,Pakaian,7,250000,1750000,Surabaya,QRIS
+960,2024-03-25,Tas,Pakaian,9,200000,1800000,Medan,"Transfer Bank"
+961,2024-04-04,Buku,Pakaian,15,75000,1125000,Jakarta,QRIS
+962,2024-01-22,Laptop,Pakaian,1,8000000,8000000,Makassar,QRIS
+963,2024-04-23,Lainnya,Elektronik,7,100000,700000,Jakarta,QRIS
+964,2024-05-14,Pulpen,Aksesoris,15,5000,75000,Surabaya,QRIS
+965,2024-04-14,Mouse,Aksesoris,14,100000,1400000,Bandung,"Transfer Bank"
+966,2024-02-05,Buku,Pakaian,4,75000,300000,Medan,"Kartu Kredit"
+967,2024-06-09,Keyboard,Pakaian,8,250000,2000000,Jakarta,QRIS
+968,2024-01-24,Lainnya,Pakaian,2,100000,200000,Medan,QRIS
+969,2024-01-02,Laptop,Elektronik,14,8000000,112000000,Medan,Cash
+970,2024-06-18,Mouse,Aksesoris,11,100000,1100000,Medan,QRIS
+971,2024-01-18,Laptop,Elektronik,11,8000000,88000000,Surabaya,"Transfer Bank"
+972,2024-05-26,Lainnya,Pakaian,7,100000,700000,Makassar,Cash
+973,2024-02-16,Pulpen,Pakaian,4,5000,20000,Makassar,QRIS
+974,2024-03-31,Keyboard,ATK,4,250000,1000000,Bandung,QRIS
+975,2024-01-24,Laptop,Pakaian,15,8000000,120000000,Bandung,QRIS
+976,2024-01-22,Keyboard,ATK,2,250000,500000,Surabaya,QRIS
+977,2024-06-13,Lainnya,Aksesoris,6,100000,600000,Makassar,QRIS
+978,2024-03-27,Mouse,ATK,5,100000,500000,Bandung,"Transfer Bank"
+979,2024-02-11,Mouse,ATK,15,100000,1500000,Bandung,QRIS
+980,2024-04-06,Lainnya,Elektronik,4,100000,400000,Surabaya,QRIS
+981,2024-04-04,Keyboard,Aksesoris,11,250000,2750000,Surabaya,"Transfer Bank"
+982,2024-01-08,Buku,Aksesoris,9,75000,675000,Makassar,QRIS
+983,2024-01-23,Keyboard,Elektronik,8,250000,2000000,Medan,QRIS
+984,2024-05-07,Headset,ATK,3,300000,900000,Surabaya,"Kartu Kredit"
+985,2024-02-20,Lainnya,Aksesoris,7,100000,700000,Medan,"Kartu Kredit"
+986,2024-02-18,Headset,Pakaian,9,300000,2700000,Bandung,"Transfer Bank"
+987,2024-02-28,Laptop,Aksesoris,3,8000000,24000000,Makassar,QRIS
+988,2024-04-03,Keyboard,Aksesoris,13,250000,3250000,Medan,QRIS
+989,2024-05-03,Headset,Pakaian,14,300000,4200000,Makassar,QRIS
+990,2024-01-27,Headset,Elektronik,9,300000,2700000,Makassar,"Transfer Bank"
+991,2024-06-19,Pulpen,Pakaian,14,5000,70000,Surabaya,QRIS
+992,2024-05-11,Keyboard,ATK,6,250000,1500000,Jakarta,QRIS
+993,2024-03-24,Keyboard,ATK,5,250000,1250000,Jakarta,Cash
+994,2024-03-07,Buku,Pakaian,5,75000,375000,Makassar,"Kartu Kredit"
+995,2024-01-23,Tas,Elektronik,1,200000,200000,Jakarta,"Transfer Bank"
+996,2024-03-18,Lainnya,ATK,10,100000,1000000,Bandung,"Kartu Kredit"
+997,2024-04-28,Buku,Pakaian,8,75000,600000,Surabaya,QRIS
+998,2024-04-20,Laptop,ATK,13,8000000,104000000,Jakarta,"Transfer Bank"
+999,2024-05-20,Keyboard,Pakaian,15,250000,3750000,Makassar,QRIS
+1000,2024-05-24,Lainnya,Pakaian,2,100000,200000,Jakarta,"Transfer Bank"
+1001,2024-03-21,Keyboard,ATK,15,250000,3750000,Surabaya,Cash
+1002,2024-05-05,Keyboard,Pakaian,2,250000,500000,Medan,"Kartu Kredit"
+1003,2024-02-12,Lainnya,Pakaian,3,100000,300000,Bandung,Cash
+1004,2024-06-17,Lainnya,ATK,3,100000,300000,Jakarta,"Transfer Bank"
+1005,2024-01-04,Pulpen,ATK,10,5000,50000,Surabaya,QRIS
+1006,2024-01-31,Lainnya,ATK,14,100000,1400000,Jakarta,QRIS
+1007,2024-06-15,Tas,Pakaian,5,200000,1000000,Medan,"Transfer Bank"
+1008,2024-05-11,Lainnya,ATK,5,100000,500000,Medan,QRIS
+1009,2024-06-12,Buku,Aksesoris,7,75000,525000,Jakarta,Cash
+1010,2024-02-04,Buku,Elektronik,3,75000,225000,Surabaya,Cash
+1011,2024-05-23,Mouse,Aksesoris,6,100000,600000,Medan,QRIS
+1012,2024-02-23,Pulpen,ATK,13,5000,65000,Surabaya,"Kartu Kredit"
+1013,2024-04-01,Tas,Pakaian,9,200000,1800000,Medan,"Kartu Kredit"
+1014,2024-02-22,Buku,Elektronik,5,75000,375000,Bandung,QRIS
+1015,2024-03-12,Tas,Pakaian,12,200000,2400000,Medan,Cash
+1016,2024-03-21,Headset,ATK,8,300000,2400000,Bandung,"Transfer Bank"
+1017,2024-06-10,Headset,Pakaian,11,300000,3300000,Jakarta,"Kartu Kredit"
+1018,2024-03-12,Pulpen,ATK,4,5000,20000,Jakarta,"Kartu Kredit"
+1019,2024-06-01,Lainnya,Elektronik,11,100000,1100000,Surabaya,Cash
+1020,2024-06-17,Buku,Elektronik,11,75000,825000,Bandung,QRIS
+1021,2024-06-17,Tas,Pakaian,13,200000,2600000,Bandung,"Kartu Kredit"
+1022,2024-01-09,Keyboard,Elektronik,8,250000,2000000,Makassar,QRIS
+1023,2024-06-26,Keyboard,Pakaian,9,250000,2250000,Surabaya,Cash
+1024,2024-02-13,Headset,Aksesoris,5,300000,1500000,Makassar,QRIS
+1025,2024-02-13,Lainnya,Aksesoris,2,100000,200000,Jakarta,"Transfer Bank"
+1026,2024-03-10,Buku,ATK,15,75000,1125000,Jakarta,"Transfer Bank"
+1027,2024-03-19,Pulpen,Pakaian,6,5000,30000,Makassar,"Kartu Kredit"
+1028,2024-05-05,Pulpen,Elektronik,4,5000,20000,Medan,QRIS
+1029,2024-06-24,Pulpen,Aksesoris,10,5000,50000,Medan,Cash
+1030,2024-05-02,Mouse,Elektronik,5,100000,500000,Medan,QRIS
+1031,2024-04-11,Keyboard,Pakaian,4,250000,1000000,Medan,QRIS
+1032,2024-06-06,Buku,ATK,14,75000,1050000,Surabaya,"Kartu Kredit"
+1033,2024-06-04,Lainnya,Elektronik,6,100000,600000,Bandung,"Kartu Kredit"
+1034,2024-05-18,Laptop,Aksesoris,11,8000000,88000000,Medan,"Transfer Bank"
+1035,2024-05-06,Keyboard,Elektronik,10,250000,2500000,Medan,QRIS
+1036,2024-03-17,Headset,Aksesoris,11,300000,3300000,Surabaya,"Transfer Bank"
+1037,2024-06-24,Mouse,ATK,14,100000,1400000,Makassar,"Kartu Kredit"
+1038,2024-02-08,Pulpen,Pakaian,14,5000,70000,Surabaya,QRIS
+1039,2024-04-06,Buku,Aksesoris,12,75000,900000,Medan,Cash
+1040,2024-04-04,Laptop,Elektronik,3,8000000,24000000,Surabaya,Cash
+1041,2024-03-21,Tas,Aksesoris,12,200000,2400000,Surabaya,Cash
+1042,2024-01-28,Laptop,Pakaian,3,8000000,24000000,Bandung,"Kartu Kredit"
+1043,2024-01-03,Pulpen,ATK,1,5000,5000,Medan,QRIS
+1044,2024-04-24,Laptop,Aksesoris,1,8000000,8000000,Surabaya,QRIS
+1045,2024-04-26,Keyboard,Aksesoris,12,250000,3000000,Makassar,QRIS
+1046,2024-04-20,Headset,Aksesoris,3,300000,900000,Medan,QRIS
+1047,2024-03-24,Buku,Pakaian,1,75000,75000,Bandung,Cash
+1048,2024-05-28,Pulpen,Pakaian,14,5000,70000,Surabaya,Cash
+1049,2024-06-23,Lainnya,ATK,3,100000,300000,Medan,"Transfer Bank"
+1050,2024-06-14,Headset,Pakaian,12,300000,3600000,Jakarta,QRIS
+1051,2024-03-24,Headset,Elektronik,9,300000,2700000,Jakarta,QRIS
+1052,2024-06-28,Mouse,ATK,6,100000,600000,Bandung,Cash
+1053,2024-01-04,Pulpen,ATK,2,5000,10000,Medan,"Transfer Bank"
+1054,2024-01-11,Mouse,Pakaian,11,100000,1100000,Makassar,QRIS
+1055,2024-01-29,Laptop,Aksesoris,1,8000000,8000000,Surabaya,QRIS
+1056,2024-02-11,Pulpen,Elektronik,5,5000,25000,Makassar,"Kartu Kredit"
+1057,2024-01-25,Buku,ATK,9,75000,675000,Medan,QRIS
+1058,2024-01-20,Pulpen,Aksesoris,15,5000,75000,Surabaya,Cash
+1059,2024-05-29,Pulpen,Pakaian,14,5000,70000,Bandung,"Transfer Bank"
+1060,2024-03-28,Pulpen,ATK,14,5000,70000,Makassar,Cash
+1061,2024-04-15,Laptop,ATK,11,8000000,88000000,Surabaya,Cash
+1062,2024-01-10,Pulpen,ATK,12,5000,60000,Surabaya,QRIS
+1063,2024-06-21,Keyboard,Aksesoris,13,250000,3250000,Bandung,QRIS
+1064,2024-05-03,Buku,Pakaian,3,75000,225000,Bandung,QRIS
+1065,2024-06-13,Lainnya,Pakaian,9,100000,900000,Makassar,QRIS
+1066,2024-02-17,Headset,Aksesoris,5,300000,1500000,Makassar,"Transfer Bank"
+1067,2024-03-13,Lainnya,Aksesoris,5,100000,500000,Medan,QRIS
+1068,2024-01-20,Lainnya,Elektronik,6,100000,600000,Makassar,"Kartu Kredit"
+1069,2024-05-26,Tas,Pakaian,4,200000,800000,Medan,"Transfer Bank"
+1070,2024-01-31,Laptop,Elektronik,2,8000000,16000000,Medan,QRIS
+1071,2024-05-05,Pulpen,Pakaian,15,5000,75000,Jakarta,Cash
+1072,2024-04-19,Mouse,Pakaian,1,100000,100000,Surabaya,QRIS
+1073,2024-01-23,Tas,Aksesoris,3,200000,600000,Bandung,Cash
+1074,2024-03-11,Buku,Pakaian,3,75000,225000,Bandung,QRIS
+1075,2024-02-22,Headset,Elektronik,7,300000,2100000,Medan,"Transfer Bank"
+1076,2024-01-17,Mouse,ATK,13,100000,1300000,Jakarta,Cash
+1077,2024-01-18,Buku,Pakaian,7,75000,525000,Bandung,Cash
+1078,2024-06-13,Mouse,Aksesoris,9,100000,900000,Medan,QRIS
+1079,2024-01-24,Pulpen,Pakaian,8,5000,40000,Bandung,QRIS
+1080,2024-04-17,Tas,Elektronik,13,200000,2600000,Surabaya,QRIS
+1081,2024-01-11,Buku,Aksesoris,9,75000,675000,Jakarta,"Transfer Bank"
+1082,2024-06-28,Pulpen,Elektronik,14,5000,70000,Medan,QRIS
+1083,2024-05-02,Lainnya,ATK,10,100000,1000000,Medan,Cash
+1084,2024-04-01,Headset,Aksesoris,1,300000,300000,Medan,QRIS
+1085,2024-01-06,Buku,Elektronik,7,75000,525000,Jakarta,Cash
+1086,2024-01-04,Headset,Aksesoris,12,300000,3600000,Bandung,"Kartu Kredit"
+1087,2024-05-02,Keyboard,Aksesoris,1,250000,250000,Bandung,QRIS
+1088,2024-02-13,Buku,Aksesoris,9,75000,675000,Bandung,"Transfer Bank"
+1089,2024-03-28,Buku,Elektronik,3,75000,225000,Surabaya,QRIS
+1090,2024-06-26,Tas,Pakaian,12,200000,2400000,Medan,Cash
+1091,2024-01-13,Tas,Pakaian,2,200000,400000,Surabaya,QRIS
+1092,2024-03-28,Keyboard,ATK,3,250000,750000,Surabaya,QRIS
+1093,2024-05-25,Pulpen,Aksesoris,5,5000,25000,Jakarta,QRIS
+1094,2024-04-04,Pulpen,Aksesoris,15,5000,75000,Surabaya,QRIS
+1095,2024-01-22,Lainnya,Pakaian,7,100000,700000,Medan,"Transfer Bank"
+1096,2024-01-05,Pulpen,Pakaian,4,5000,20000,Bandung,"Transfer Bank"
+1097,2024-02-21,Pulpen,ATK,12,5000,60000,Makassar,"Transfer Bank"
+1098,2024-01-16,Keyboard,ATK,10,250000,2500000,Bandung,Cash
+1099,2024-02-17,Pulpen,Pakaian,11,5000,55000,Surabaya,QRIS
+1100,2024-02-04,Pulpen,Aksesoris,13,5000,65000,Jakarta,Cash
+1101,2024-03-17,Tas,ATK,4,200000,800000,Makassar,QRIS
+1102,2024-05-24,Keyboard,Elektronik,10,250000,2500000,Surabaya,"Kartu Kredit"
+1103,2024-06-28,Laptop,Pakaian,3,8000000,24000000,Medan,QRIS
+1104,2024-03-05,Tas,Aksesoris,9,200000,1800000,Jakarta,QRIS
+1105,2024-03-17,Lainnya,Elektronik,6,100000,600000,Surabaya,QRIS
+1106,2024-04-24,Headset,Elektronik,15,300000,4500000,Surabaya,Cash
+1107,2024-05-06,Lainnya,ATK,11,100000,1100000,Medan,Cash
+1108,2024-01-08,Laptop,ATK,15,8000000,120000000,Makassar,QRIS
+1109,2024-04-02,Pulpen,ATK,4,5000,20000,Medan,QRIS
+1110,2024-01-03,Laptop,Aksesoris,5,8000000,40000000,Jakarta,Cash
+1111,2024-04-23,Keyboard,Elektronik,1,250000,250000,Surabaya,QRIS
+1112,2024-04-18,Keyboard,ATK,12,250000,3000000,Surabaya,QRIS
+1113,2024-01-14,Headset,Pakaian,5,300000,1500000,Makassar,"Transfer Bank"
+1114,2024-06-17,Mouse,Aksesoris,3,100000,300000,Surabaya,"Transfer Bank"
+1115,2024-05-26,Lainnya,Elektronik,9,100000,900000,Medan,"Transfer Bank"
+1116,2024-02-09,Headset,Elektronik,9,300000,2700000,Surabaya,QRIS
+1117,2024-06-26,Headset,Aksesoris,6,300000,1800000,Surabaya,"Transfer Bank"
+1118,2024-04-10,Tas,ATK,8,200000,1600000,Surabaya,Cash
+1119,2024-06-11,Mouse,Aksesoris,1,100000,100000,Surabaya,Cash
+1120,2024-01-09,Tas,ATK,7,200000,1400000,Medan,"Transfer Bank"
+1121,2024-04-08,Buku,Aksesoris,2,75000,150000,Surabaya,Cash
+1122,2024-03-10,Lainnya,Pakaian,3,100000,300000,Makassar,QRIS
+1123,2024-01-18,Pulpen,Aksesoris,1,5000,5000,Medan,"Transfer Bank"
+1124,2024-03-07,Lainnya,Pakaian,3,100000,300000,Medan,"Transfer Bank"
+1125,2024-03-26,Tas,Aksesoris,3,200000,600000,Jakarta,QRIS
+1126,2024-04-21,Lainnya,Pakaian,10,100000,1000000,Bandung,QRIS
+1127,2024-02-11,Headset,ATK,13,300000,3900000,Surabaya,QRIS
+1128,2024-05-08,Keyboard,ATK,5,250000,1250000,Surabaya,Cash
+1129,2024-06-21,Headset,Elektronik,10,300000,3000000,Surabaya,"Kartu Kredit"
+1130,2024-03-02,Headset,ATK,11,300000,3300000,Makassar,QRIS
+1131,2024-04-11,Pulpen,Aksesoris,1,5000,5000,Medan,QRIS
+1132,2024-03-25,Headset,ATK,12,300000,3600000,Jakarta,"Transfer Bank"
+1133,2024-06-09,Lainnya,Pakaian,5,100000,500000,Medan,QRIS
+1134,2024-01-14,Headset,Pakaian,8,300000,2400000,Bandung,Cash
+1135,2024-04-11,Mouse,Aksesoris,8,100000,800000,Bandung,Cash
+1136,2024-01-15,Lainnya,Aksesoris,1,100000,100000,Bandung,QRIS
+1137,2024-03-11,Headset,Pakaian,15,300000,4500000,Jakarta,QRIS
+1138,2024-05-23,Lainnya,Elektronik,15,100000,1500000,Medan,Cash
+1139,2024-02-27,Tas,Aksesoris,15,200000,3000000,Medan,"Transfer Bank"
+1140,2024-02-07,Headset,Elektronik,8,300000,2400000,Medan,Cash
+1141,2024-06-22,Laptop,ATK,5,8000000,40000000,Medan,Cash
+1142,2024-05-22,Pulpen,ATK,10,5000,50000,Jakarta,"Kartu Kredit"
+1143,2024-05-06,Pulpen,Elektronik,7,5000,35000,Surabaya,"Transfer Bank"
+1144,2024-03-05,Headset,Pakaian,4,300000,1200000,Medan,Cash
+1145,2024-01-05,Headset,Pakaian,13,300000,3900000,Surabaya,Cash
+1146,2024-02-24,Laptop,ATK,10,8000000,80000000,Surabaya,Cash
+1147,2024-01-25,Buku,Elektronik,15,75000,1125000,Bandung,QRIS
+1148,2024-05-01,Tas,ATK,1,200000,200000,Bandung,"Transfer Bank"
+1149,2024-06-02,Headset,Pakaian,3,300000,900000,Jakarta,QRIS
+1150,2024-01-05,Lainnya,ATK,3,100000,300000,Medan,Cash
+1151,2024-04-17,Pulpen,ATK,4,5000,20000,Makassar,Cash
+1152,2024-06-11,Pulpen,ATK,11,5000,55000,Surabaya,QRIS
+1153,2024-05-16,Laptop,Elektronik,5,8000000,40000000,Jakarta,Cash
+1154,2024-06-12,Pulpen,Elektronik,1,5000,5000,Surabaya,"Transfer Bank"
+1155,2024-04-29,Headset,ATK,15,300000,4500000,Surabaya,QRIS
+1156,2024-01-28,Buku,ATK,13,75000,975000,Surabaya,Cash
+1157,2024-06-01,Buku,ATK,4,75000,300000,Bandung,Cash
+1158,2024-01-31,Tas,ATK,11,200000,2200000,Surabaya,QRIS
+1159,2024-04-02,Tas,Pakaian,9,200000,1800000,Bandung,QRIS
+1160,2024-02-12,Laptop,Elektronik,4,8000000,32000000,Medan,QRIS
+1161,2024-01-22,Lainnya,Elektronik,7,100000,700000,Surabaya,QRIS
+1162,2024-06-25,Keyboard,ATK,4,250000,1000000,Makassar,"Transfer Bank"
+1163,2024-06-15,Buku,Elektronik,7,75000,525000,Bandung,QRIS
+1164,2024-05-12,Laptop,ATK,6,8000000,48000000,Jakarta,"Transfer Bank"
+1165,2024-02-28,Keyboard,Pakaian,7,250000,1750000,Makassar,QRIS
+1166,2024-05-10,Laptop,Aksesoris,7,8000000,56000000,Makassar,QRIS
+1167,2024-04-30,Buku,Aksesoris,1,75000,75000,Makassar,QRIS
+1168,2024-04-23,Mouse,ATK,12,100000,1200000,Surabaya,Cash
+1169,2024-04-29,Headset,Aksesoris,12,300000,3600000,Makassar,QRIS
+1170,2024-04-12,Keyboard,Elektronik,5,250000,1250000,Medan,QRIS
+1171,2024-05-03,Laptop,Pakaian,14,8000000,112000000,Surabaya,"Kartu Kredit"
+1172,2024-01-14,Buku,ATK,6,75000,450000,Jakarta,"Transfer Bank"
+1173,2024-03-17,Tas,Aksesoris,14,200000,2800000,Surabaya,Cash
+1174,2024-02-02,Lainnya,ATK,9,100000,900000,Makassar,"Kartu Kredit"
+1175,2024-02-13,Laptop,ATK,13,8000000,104000000,Bandung,"Transfer Bank"
+1176,2024-02-02,Mouse,Pakaian,14,100000,1400000,Jakarta,QRIS
+1177,2024-05-29,Pulpen,Aksesoris,9,5000,45000,Bandung,QRIS
+1178,2024-01-06,Headset,Pakaian,9,300000,2700000,Jakarta,"Transfer Bank"
+1179,2024-05-05,Pulpen,Elektronik,8,5000,40000,Makassar,QRIS
+1180,2024-02-26,Pulpen,Pakaian,11,5000,55000,Makassar,QRIS
+1181,2024-04-27,Mouse,Elektronik,3,100000,300000,Bandung,"Kartu Kredit"
+1182,2024-05-29,Headset,Elektronik,9,300000,2700000,Surabaya,Cash
+1183,2024-06-05,Lainnya,Aksesoris,14,100000,1400000,Jakarta,Cash
+1184,2024-06-01,Lainnya,Pakaian,9,100000,900000,Jakarta,Cash
+1185,2024-01-14,Keyboard,Pakaian,1,250000,250000,Surabaya,Cash
+1186,2024-06-02,Lainnya,ATK,8,100000,800000,Medan,Cash
+1187,2024-02-27,Pulpen,Pakaian,8,5000,40000,Medan,"Transfer Bank"
+1188,2024-04-29,Lainnya,Elektronik,8,100000,800000,Jakarta,"Transfer Bank"
+1189,2024-04-23,Headset,Aksesoris,12,300000,3600000,Bandung,QRIS
+1190,2024-02-04,Mouse,Elektronik,13,100000,1300000,Jakarta,Cash
+1191,2024-06-21,Laptop,Elektronik,6,8000000,48000000,Surabaya,"Transfer Bank"
+1192,2024-03-26,Buku,Elektronik,4,75000,300000,Medan,QRIS
+1193,2024-03-12,Mouse,Pakaian,6,100000,600000,Jakarta,Cash
+1194,2024-06-11,Keyboard,Pakaian,1,250000,250000,Makassar,QRIS
+1195,2024-03-25,Headset,Pakaian,15,300000,4500000,Medan,QRIS
+1196,2024-06-22,Headset,Aksesoris,5,300000,1500000,Medan,QRIS
+1197,2024-03-07,Tas,Pakaian,4,200000,800000,Jakarta,QRIS
+1198,2024-05-17,Pulpen,Pakaian,10,5000,50000,Bandung,QRIS
+1199,2024-02-17,Tas,Aksesoris,3,200000,600000,Surabaya,QRIS
+1200,2024-02-10,Pulpen,Pakaian,9,5000,45000,Makassar,Cash
